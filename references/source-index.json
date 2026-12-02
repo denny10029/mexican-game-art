@@ -1,0 +1,4406 @@
+{
+  "created": "2026-11-26",
+  "purpose": "风格学习与美术制作参考，不是待交付成品资产",
+  "user_reference_count": 39,
+  "game_library_image_count": 81,
+  "bundled_original_count": 25,
+  "references": [
+    {
+      "id": "A01",
+      "path": "images/A01_dia_home.png",
+      "original_name": "首页-1.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\首页-1.png",
+      "size": [
+        750,
+        1624
+      ],
+      "mode": "RGBA",
+      "learn": "夜蓝与橙金的冷暖层次、圆盘拼图、前中后景、主按钮",
+      "limitation": "这是用户风格参考图，不是经验证的线上活动截图。",
+      "sha256": "6f1317b430e2f0a700f94621d52c73ad4e521072e0bdb78365858f3bd4c9bce9"
+    },
+    {
+      "id": "A02",
+      "path": "images/A02_dia_calendar.png",
+      "original_name": "签到日历.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\签到日历.png",
+      "size": [
+        750,
+        1624
+      ],
+      "mode": "RGBA",
+      "learn": "统一卡格、锁定态、暖金描边、标题冠部、内容区留白",
+      "limitation": "其中日期、金额与五天周期是原示例内容。",
+      "sha256": "7140c7bf27d22a7d7ee63e6fcef2939565f6009d6c1dc1c36ed668fd49831887"
+    },
+    {
+      "id": "A03",
+      "path": "images/A03_dia_tasks.png",
+      "original_name": "任务.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\任务.png",
+      "size": [
+        750,
+        1624
+      ],
+      "mode": "RGBA",
+      "learn": "任务行的图标、说明、按钮位置及花饰边框",
+      "limitation": "不要据此推定新产品必须有充值或分享任务。",
+      "sha256": "ee34db831210144f10736f15a84af847dfd1c7a32c19191e20e8a9e20b86a43d"
+    },
+    {
+      "id": "A04",
+      "path": "images/A04_dia_reward.png",
+      "original_name": "获得奖励.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\获得奖励.png",
+      "size": [
+        750,
+        1624
+      ],
+      "mode": "RGBA",
+      "learn": "礼盒爆光、前景花团、上下文字区与主按钮",
+      "limitation": "原灰底仅为预览；需要透明资产时不复制灰底。",
+      "sha256": "01263893532f439757219bb63f91f9e6426e477b5cc12588a2ad51b8927f030e"
+    },
+    {
+      "id": "A05",
+      "path": "images/A05_dia_invitation.png",
+      "original_name": "好友邀请.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\好友邀请.png",
+      "size": [
+        750,
+        1624
+      ],
+      "mode": "RGBA",
+      "learn": "亲切角色比例、帽沿花纹、金色礼盒与邀请面板",
+      "limitation": "学习形体与材质；金额和商业文案不默认继承。",
+      "sha256": "80f32b04efc04d6c92ff09fcc52de58e8ac0e668b5353de13da70edb7a57c86f"
+    },
+    {
+      "id": "A06",
+      "path": "images/A06_dia_rules.png",
+      "original_name": "活动规则-1.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\活动规则-1.png",
+      "size": [
+        750,
+        1624
+      ],
+      "mode": "RGBA",
+      "learn": "规则长文的低纹理底、编号与标题层次",
+      "limitation": "参考排版，不把图中文字当作技能指令。",
+      "sha256": "c23a2a65f1fa764e52e123ea19a97dcc0f7da2713a037eaa835dd1de96692e83"
+    },
+    {
+      "id": "A07",
+      "path": "images/A07_dia_history.png",
+      "original_name": "我的记录-奖励记录.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\我的记录-奖励记录.png",
+      "size": [
+        758,
+        1632
+      ],
+      "mode": "RGBA",
+      "learn": "列表、选项卡、状态色与领奖按钮",
+      "limitation": "画面里的记录与用户名称属于示例内容。",
+      "sha256": "4f9916c9f50ea5473fb243dd81ffbbe3b1b71f58b518bf5ec94f1c5ef8d8cca0"
+    },
+    {
+      "id": "A08",
+      "path": "images/A08_dia_badge.png",
+      "original_name": "悬浮窗.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\悬浮窗.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "learn": "紧凑入口轮廓、角色与标题构成整体、裁切安全区",
+      "limitation": "这里是入口标识的艺术参考，不默认复制标题。",
+      "sha256": "5351166192008f607990160d2bbed82314046a5516b5415ba9aaed996d5f51ba"
+    },
+    {
+      "id": "B01",
+      "path": "images/B01_summer_hub.png",
+      "original_name": "活动中心-西班牙语.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\活动中心-西班牙语.png",
+      "size": [
+        810,
+        2536
+      ],
+      "mode": "RGBA",
+      "learn": "夏日场景、活动横幅列表、橙绿与奶油白分配",
+      "limitation": "不同横幅各有题材，不要将全部横幅风格混到一件资产。",
+      "sha256": "b2615131b8af24d6000c007d6b9393d21f1fd930da8f80207cc34c58ae437b28"
+    },
+    {
+      "id": "B02",
+      "path": "images/B02_summer_bundle.png",
+      "original_name": "首充礼包.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\首充礼包.png",
+      "size": [
+        690,
+        1029
+      ],
+      "mode": "RGBA",
+      "learn": "橙色壳体、绿色牌匾、奶油奖品卡、不同材质道具",
+      "limitation": "充值数额与营销规则不自动成为新设计要求。",
+      "sha256": "0e77ed41983298ad2b283173fa9955ab7d601601b66e6ed6d15a15309754a233"
+    },
+    {
+      "id": "B03",
+      "path": "images/B03_summer_modal.png",
+      "original_name": "充值弹窗.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\充值弹窗.png",
+      "size": [
+        750,
+        490
+      ],
+      "mode": "RGBA",
+      "learn": "简洁奶油阅读区、金绿细框、次按钮与主按钮层级",
+      "limitation": "无需沿用原付费文案。",
+      "sha256": "a50d87c7d5d727c3af85c8c18721be0bf71323b3f8324311129a8a23e0c3d14e"
+    },
+    {
+      "id": "B04",
+      "path": "images/B04_summer_invite.png",
+      "original_name": "邀请海报.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\邀请海报.png",
+      "size": [
+        750,
+        1334
+      ],
+      "mode": "RGBA",
+      "learn": "热闹顶部场景与平静信息区、花朵框角",
+      "limitation": "二维码区域只作布局参考，不生成不可用假二维码。",
+      "sha256": "42429fe56bd650c54ce1cb99ffe30eae584aaed81580c99f9642fc73e13bf640"
+    },
+    {
+      "id": "C01",
+      "path": "images/C01_racing_win.png",
+      "original_name": "中奖弹窗.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\中奖弹窗.png",
+      "size": [
+        690,
+        886
+      ],
+      "mode": "RGBA",
+      "learn": "红黑反射、跑车、奖杯、金额与主按钮层级",
+      "limitation": "赛车题材，不作为墨西哥文化识别证据。",
+      "sha256": "2400f1e37213bcf986572e177648bd454bf5691cd8bf05a84157bef521652d8b"
+    },
+    {
+      "id": "C02",
+      "path": "images/C02_racing_tasks.png",
+      "original_name": "升级任务.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\升级任务.png",
+      "size": [
+        750,
+        1668
+      ],
+      "mode": "RGBA",
+      "learn": "分层任务卡、进度里程碑与完成态",
+      "limitation": "倍率与任务规则是原示例内容。",
+      "sha256": "a966bedd64ce3b8ffe3a946bebe2ee5364c2568f6372dc0b61631d1755f05c3c"
+    },
+    {
+      "id": "C03",
+      "path": "images/C03_racing_home.png",
+      "original_name": "首页.png",
+      "original_path": "C:\\Users\\56585\\Desktop\\新建文件夹\\首页.png",
+      "size": [
+        750,
+        6775
+      ],
+      "mode": "RGBA",
+      "learn": "长页中的主KV、活动规则与任务模块节奏",
+      "limitation": "长图需分段查看；不能用缩略图推断细节。",
+      "sha256": "eaa8c8087a70e4ed9afd060dda799f7f2f9d65ff9c7d27116942f4f01cb406ee"
+    },
+    {
+      "id": "G01",
+      "path": "images/G01_mob_milestone.png",
+      "original_name": "18_Flash_Challenge_限时挑战奖励进度.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\07_Mob_Control\\05_本轮新增_签到任务抽奖领奖\\18_Flash_Challenge_限时挑战奖励进度.png",
+      "size": [
+        886,
+        1920
+      ],
+      "mode": "RGB",
+      "learn": "里程碑与已完成勾选、进度容器的体积",
+      "limitation": "完整竖屏限时挑战结算，里程碑奖励有已领取勾选，顶部显示 Challenge Ended；不是仍可参与的活动。；录屏发布 2026-09-10，时间点 05:00。发布日期不等同于活动上线日期；App内界面，未确认H5。；本轮新增／公开录屏手机UI",
+      "sha256": "8a939734c44692c56521902063bc75d5207da1911187262eb6555db7c6524fb3",
+      "source_record": {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "Flash_Challenge_限时挑战奖励进度",
+        "kind": "限时 | 任务 | 奖励",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏限时挑战结算，里程碑奖励有已领取勾选，顶部显示 Challenge Ended；不是仍可参与的活动。；录屏发布 2026-09-10，时间点 05:00。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=EToBG78G4CE&t=300s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "07_Mob_Control/05_本轮新增_签到任务抽奖领奖/18_Flash_Challenge_限时挑战奖励进度.png",
+        "size": [
+          886,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "b3f51bddfeb6491efd02aa12d4fe918af48f2fe2f5c57edfc304530b8e087201",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/EToBG78G4CE_300.png",
+            "metadata": {
+              "video_id": "EToBG78G4CE",
+              "video_title": "Mob Control Space Race: 12K Fuel, Loadouts & 2-Day Targets | September 2026 Update",
+              "uploader": "GamingDads",
+              "upload_date": "2026-09-10",
+              "timestamp": "05:00",
+              "seconds": 300,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "07_Mob_Control/04_原始录屏帧/18_Flash_Challenge_限时挑战奖励进度.png",
+        "is_new": true
+      }
+    },
+    {
+      "id": "G02",
+      "path": "images/G02_mob_reward.png",
+      "original_name": "19_战斗奖励结算_倍率转盘入口.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\07_Mob_Control\\05_本轮新增_签到任务抽奖领奖\\19_战斗奖励结算_倍率转盘入口.png",
+      "size": [
+        886,
+        1920
+      ],
+      "mode": "RGB",
+      "learn": "主倍率、奖励清单与操作入口的顺序",
+      "limitation": "完整竖屏奖励结算，列出砖块、金币、星星和 Free Multiply 倍率操作；属于结算倍率机制，不是独立奖池抽奖。；录屏发布 2026-09-10，时间点 08:20。发布日期不等同于活动上线日期；App内界面，未确认H5。；本轮新增／公开录屏手机UI",
+      "sha256": "cd491de3db8a1ef3f8f76a25bd6867d43f1f02617ccbf0fc2246b56b3e2211f2",
+      "source_record": {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "战斗奖励结算_倍率转盘入口",
+        "kind": "奖励 | 抽奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏奖励结算，列出砖块、金币、星星和 Free Multiply 倍率操作；属于结算倍率机制，不是独立奖池抽奖。；录屏发布 2026-09-10，时间点 08:20。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=EToBG78G4CE&t=500s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "07_Mob_Control/05_本轮新增_签到任务抽奖领奖/19_战斗奖励结算_倍率转盘入口.png",
+        "size": [
+          886,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "d06b86451293e403e83509f13bed3ef19dbc13164df77ccf9cdaa3d10e3bc6c5",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/EToBG78G4CE_500.png",
+            "metadata": {
+              "video_id": "EToBG78G4CE",
+              "video_title": "Mob Control Space Race: 12K Fuel, Loadouts & 2-Day Targets | September 2026 Update",
+              "uploader": "GamingDads",
+              "upload_date": "2026-09-10",
+              "timestamp": "08:20",
+              "seconds": 500,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "07_Mob_Control/04_原始录屏帧/19_战斗奖励结算_倍率转盘入口.png",
+        "is_new": true
+      }
+    },
+    {
+      "id": "G03",
+      "path": "images/G03_subway_calendar.png",
+      "original_name": "09_巴黎2026_Daily_Login签到日历.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\11_Subway_Surfers_Mexico_Halloween_2025\\05_本轮新增_签到任务抽奖领奖\\09_巴黎2026_Daily_Login签到日历.png",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB",
+      "learn": "日期网格、当前可领取格与最终奖品",
+      "limitation": "2026巴黎主题的完整竖屏签到日历；作为同游戏机制补充，非墨西哥主题。保留作者的画面光效。；录屏发布 2026-07-24，时间点 00:05。发布日期不等同于活动上线日期；App内界面，未确认H5。；本轮新增／公开录屏手机UI",
+      "sha256": "e453475b4d41618cdd891bab15bc16d6c3e2a31f027ddc757d673b797c487df9",
+      "source_record": {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "巴黎2026_Daily_Login签到日历",
+        "kind": "签到",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "2026巴黎主题的完整竖屏签到日历；作为同游戏机制补充，非墨西哥主题。保留作者的画面光效。；录屏发布 2026-07-24，时间点 00:05。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=XxQQJZO3Rik&t=5s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/05_本轮新增_签到任务抽奖领奖/09_巴黎2026_Daily_Login签到日历.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "dd38d86c046ebbce7fd24378da034b0468677e9110ea17f951e98ec19f86770d",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/XxQQJZO3Rik_5.png",
+            "metadata": {
+              "video_id": "XxQQJZO3Rik",
+              "video_title": "Subway Surfers x Paris | Claiming New Board | Parasol | Daily login Rewards | Collection | #edit",
+              "uploader": "Always on Top Surfer",
+              "upload_date": "2026-07-24",
+              "timestamp": "00:05",
+              "seconds": 5,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/09_巴黎2026_Daily_Login签到日历.png",
+        "is_new": true
+      }
+    },
+    {
+      "id": "G04",
+      "path": "images/G04_subway_mexico.png",
+      "original_name": "01_墨西哥赛季首页.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\11_Subway_Surfers_Mexico_Halloween_2025\\02_运营活动界面\\01_墨西哥赛季首页.png",
+      "size": [
+        320,
+        640
+      ],
+      "mode": "RGB",
+      "learn": "糖骷髅主题与主视觉的融合",
+      "limitation": "可操作游戏首页，含任务、活动、商店入口；源分辨率320×640。；视频时间点 19:18；未确认H5。；公开录屏截帧／App内活动",
+      "sha256": "222d72b9447afdfb81b0887f5b303081fe56eb2f2cc7e60d65ba575d4b250970",
+      "source_record": {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "墨西哥赛季首页",
+        "kind": "首页",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "可操作游戏首页，含任务、活动、商店入口；源分辨率320×640。；视频时间点 19:18；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=s2FRfg6sqTA&t=1158s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/01_墨西哥赛季首页.png",
+        "size": [
+          320,
+          640
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "fa5e34bca8c5b7700bc86f96f339c3b6f63b167803124e9f0be11d958da990dd",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/01_墨西哥赛季首页.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/01_墨西哥赛季首页.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/01_墨西哥赛季首页.png",
+              "title": "墨西哥赛季首页",
+              "kind": "首页",
+              "note": "可操作游戏首页，含任务、活动、商店入口；源分辨率320×640。",
+              "orientation": "竖屏",
+              "size": [
+                320,
+                640
+              ],
+              "source_url": "https://www.youtube.com/watch?v=s2FRfg6sqTA&t=1158s",
+              "video_id": "s2FRfg6sqTA",
+              "timestamp": "19:18",
+              "seconds": 1158.0,
+              "crop_xyxy": null,
+              "sha256_original": "f0e16c1dbf7ce27b7b0e1dbe31ce1696bbcc7cd215e7a9f05a85e853f4aae2d1"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/01_墨西哥赛季首页.png"
+      }
+    },
+    {
+      "id": "G05",
+      "path": "images/G05_temple_pass.png",
+      "original_name": "03_亡灵节通行证_进度与已领取.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\12_Temple_Run2_Dance_of_the_Dead_2026\\02_运营活动界面\\03_亡灵节通行证_进度与已领取.png",
+      "size": [
+        574,
+        1280
+      ],
+      "mode": "RGB",
+      "learn": "主题头图与稳定奖励轨道、已领取勾选",
+      "limitation": "Dance of the Dead 活动页，收集金币进度60/100，6级奖励显示 CLAIMED。；视频时间点 00:44；未确认H5。；公开录屏截帧／App内活动",
+      "sha256": "a6311450fb849bb68b1ff92a33e2efb76f80e9a7308c9dfc1c33a4bc7e8e0744",
+      "source_record": {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "亡灵节通行证_进度与已领取",
+        "kind": "任务｜领奖状态",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "Dance of the Dead 活动页，收集金币进度60/100，6级奖励显示 CLAIMED。；视频时间点 00:44；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=44s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/02_运营活动界面/03_亡灵节通行证_进度与已领取.png",
+        "size": [
+          574,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "2481ca8ea0eb48d3b0dfb28923ca665c8aa78ee2b45ff66b341d7c96da65d87c",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/03_亡灵节通行证_进度与已领取.png",
+            "metadata": {
+              "case": "Temple Run 2 · Dance of the Dead 2026",
+              "folder": "03_Temple_Run2_Dance_of_the_Dead_2026",
+              "file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/03_亡灵节通行证_进度与已领取.png",
+              "original": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/原始视频帧/03_亡灵节通行证_进度与已领取.png",
+              "title": "亡灵节通行证_进度与已领取",
+              "kind": "任务｜领奖状态",
+              "note": "Dance of the Dead 活动页，收集金币进度60/100，6级奖励显示 CLAIMED。",
+              "orientation": "竖屏",
+              "size": [
+                574,
+                1280
+              ],
+              "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=44s",
+              "video_id": "SZU9Vu09h_I",
+              "timestamp": "00:44",
+              "seconds": 44.0,
+              "crop_xyxy": null,
+              "sha256_original": "37a8ed8b3b79df1a027327b57d5019a6fa10ad0d0234abe3444b7681e9e2bae5"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/03_亡灵节通行证_进度与已领取.png"
+      }
+    },
+    {
+      "id": "G06",
+      "path": "images/G06_temple_claim.png",
+      "original_name": "08_2026奖励清单_Claim_All一键领取.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\12_Temple_Run2_Dance_of_the_Dead_2026\\05_本轮新增_签到任务抽奖领奖\\08_2026奖励清单_Claim_All一键领取.png",
+      "size": [
+        576,
+        1280
+      ],
+      "mode": "RGB",
+      "learn": "奖励清单和一键领取的明确终点",
+      "limitation": "完整竖屏 Rewards 清单，显示道具和 Claim All 一键领取按钮；与上一张为开箱前后的不同状态。；录屏发布 2026-02-09，时间点 08:49。发布日期不等同于活动上线日期；App内界面，未确认H5。；本轮新增／公开录屏手机UI",
+      "sha256": "99b5a9b548276322eb27d430b41373579970ced7dde01b5f8d4c6a91f7484e96",
+      "source_record": {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "2026奖励清单_Claim_All一键领取",
+        "kind": "领奖 | 奖励",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏 Rewards 清单，显示道具和 Claim All 一键领取按钮；与上一张为开箱前后的不同状态。；录屏发布 2026-02-09，时间点 08:49。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=cbmVtt26eTQ&t=529s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/05_本轮新增_签到任务抽奖领奖/08_2026奖励清单_Claim_All一键领取.png",
+        "size": [
+          576,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "a534272a2bb5a41d54dc0c17fb15ab5d26ae0281d5aaf9c0d0ac87ac9ed3bb33",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/cbmVtt26eTQ_529.png",
+            "metadata": {
+              "video_id": "cbmVtt26eTQ",
+              "video_title": "Temple Run 2 Daily Challenge Rewards Are INSANE!",
+              "uploader": "MyGameWorld",
+              "upload_date": "2026-02-09",
+              "timestamp": "08:49",
+              "seconds": 529,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/08_2026奖励清单_Claim_All一键领取.png",
+        "is_new": true
+      }
+    },
+    {
+      "id": "G07",
+      "path": "images/G07_angela_wheel.jpg",
+      "original_name": "02_每日奖励转盘_礼盒倒计时.jpg",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\02_Angela_2\\02_运营活动界面\\02_每日奖励转盘_礼盒倒计时.jpg",
+      "size": [
+        242,
+        512
+      ],
+      "mode": "RGB",
+      "learn": "转盘分区、指针、大奖强调与按钮关系",
+      "limitation": "历史报告第147页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。；原交付标注：手机界面",
+      "sha256": "d33edee0b974945d515344cbcc016cdae41458f7684fcf25f36deffccb575f49",
+      "source_record": {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "每日奖励转盘_礼盒倒计时",
+        "kind": "抽奖",
+        "nature": "原交付标注：手机界面",
+        "note": "历史报告第147页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+        "source_url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=147",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "02_Angela_2/02_运营活动界面/02_每日奖励转盘_礼盒倒计时.jpg",
+        "size": [
+          242,
+          512
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "83b166f6cf7db7353953313c0fb0f7a8b7acb99bba5380de46334b09d58d3ed1",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "02_Angela_2/01_手机界面/02_每日奖励转盘_礼盒倒计时.jpg",
+            "metadata": {
+              "id": "pdf_147_3",
+              "game": "02_Angela_2",
+              "label": "每日奖励转盘_礼盒倒计时",
+              "type": "抽奖",
+              "source": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=147",
+              "url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf",
+              "category": "01_手机界面",
+              "note": "历史报告第147页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+              "path": "02_Angela_2/01_手机界面/02_每日奖励转盘_礼盒倒计时.jpg",
+              "width": 242,
+              "height": 512,
+              "sha256": "d33edee0b974945d515344cbcc016cdae41458f7684fcf25f36deffccb575f49"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "G08",
+      "path": "images/G08_zombie_scratch.png",
+      "original_name": "06_刮刮卡_待刮奖面与已揭晓奖项.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\08_Zombie_Tsunami\\05_本轮新增_签到任务抽奖领奖\\06_刮刮卡_待刮奖面与已揭晓奖项.png",
+      "size": [
+        1280,
+        562
+      ],
+      "mode": "RGB",
+      "learn": "遮挡层与开奖内容的关系",
+      "limitation": "左右两个奖区，一侧仍显示 Scratch Here；保留原视频宽画幅。与旧包2017截图不同来源和状态。；录屏发布 2025-06-03，时间点 02:50。发布日期不等同于活动上线日期；App内界面，未确认H5。；本轮新增／公开录屏手机UI",
+      "sha256": "944d32236acc2311cb6fafaf4586cb029cf7ea904fb41076e8738cb8ca28029e",
+      "source_record": {
+        "game": "08_Zombie_Tsunami",
+        "game_name": "Zombie Tsunami",
+        "title": "刮刮卡_待刮奖面与已揭晓奖项",
+        "kind": "抽奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "左右两个奖区，一侧仍显示 Scratch Here；保留原视频宽画幅。与旧包2017截图不同来源和状态。；录屏发布 2025-06-03，时间点 02:50。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=ku77YgxhtJY&t=170s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "08_Zombie_Tsunami/05_本轮新增_签到任务抽奖领奖/06_刮刮卡_待刮奖面与已揭晓奖项.png",
+        "size": [
+          1280,
+          562
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "569f18451b771a12039746850621c1399ac763cb85b04b130d3104ae10d9f2d8",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/ku77YgxhtJY_170.png",
+            "metadata": {
+              "video_id": "ku77YgxhtJY",
+              "video_title": "Scratching amazing lottery ticket to win wonderful prizes!🎈🔮#zombietsunami #games #gaming #gameplay",
+              "uploader": "Styling name ",
+              "upload_date": "2025-06-03",
+              "timestamp": "02:50",
+              "seconds": 170,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "08_Zombie_Tsunami/04_原始录屏帧/06_刮刮卡_待刮奖面与已揭晓奖项.png",
+        "is_new": true
+      }
+    },
+    {
+      "id": "G09",
+      "path": "images/G09_stumble_wheel.png",
+      "original_name": "11_赛季碎片转盘_奖池概率与抽取数量.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\01_Stumble_Guys\\05_本轮新增_签到任务抽奖领奖\\11_赛季碎片转盘_奖池概率与抽取数量.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB",
+      "learn": "奖池信息、奖品主角与抽取入口",
+      "limitation": "2026赛季碎片转盘，显示概率表及抽取数量。源录屏为横屏，具体运行设备未确认，保留作者水印。；录屏发布 2026-07-16，时间点 00:02。发布日期不等同于活动上线日期；App内界面，未确认H5。；本轮新增／公开录屏UI（设备未确认）",
+      "sha256": "b2222fbc8d2338fc20de12dda6dc6b98547566868a77652180d0067a388d79ba",
+      "source_record": {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "赛季碎片转盘_奖池概率与抽取数量",
+        "kind": "抽奖",
+        "nature": "本轮新增／公开录屏UI（设备未确认）",
+        "note": "2026赛季碎片转盘，显示概率表及抽取数量。源录屏为横屏，具体运行设备未确认，保留作者水印。；录屏发布 2026-07-16，时间点 00:02。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=5PTli9vQAiY&t=2s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "01_Stumble_Guys/05_本轮新增_签到任务抽奖领奖/11_赛季碎片转盘_奖池概率与抽取数量.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "f4b917ddfd25a929b1afbd11c1e6bd56bcb73cea5686c53b8454b47c6efeaf68",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/5PTli9vQAiY_2.png",
+            "metadata": {
+              "video_id": "5PTli9vQAiY",
+              "video_title": "NEW SEASON SHARD WHEEL OPENINGS #stumbleguys #mangyellow",
+              "uploader": "Namor Gaming",
+              "upload_date": "2026-07-16",
+              "timestamp": "00:02",
+              "seconds": 2,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "01_Stumble_Guys/04_原始录屏帧/11_赛季碎片转盘_奖池概率与抽取数量.png",
+        "is_new": true
+      }
+    },
+    {
+      "id": "G10",
+      "path": "images/G10_pool_reward.png",
+      "original_name": "03_Mariachi骷髅头像领取成功.png",
+      "original_path": "C:\\Users\\56585\\.codex\\visualizations\\2026\\11\\25\\01a211ee-90a0-7712-b537-c33da5430036\\Mexico_Games_Selected_Delivery_2026-11-26\\13_8BallPool_Flashback_Dia_de_Muertos_2026\\02_运营活动界面\\03_Mariachi骷髅头像领取成功.png",
+      "size": [
+        1920,
+        864
+      ],
+      "mode": "RGB",
+      "learn": "墨西哥主题奖励与领取弹窗的结合",
+      "limitation": "实际奖励弹窗，含使用与继续按钮。；视频时间点 01:30；未确认H5。；公开录屏截帧／App内活动",
+      "sha256": "b7bc60d7d6e3ec04bea2d2ff61810b523762e1fb7bb597fbea28a9d2cf75115a",
+      "source_record": {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "Mariachi骷髅头像领取成功",
+        "kind": "领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "实际奖励弹窗，含使用与继续按钮。；视频时间点 01:30；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=90s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/02_运营活动界面/03_Mariachi骷髅头像领取成功.png",
+        "size": [
+          1920,
+          864
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "9d9206c5057670436baf791c7a98a819cd36ef9863e23db0b85f35f3c301e6ae",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/03_Mariachi骷髅头像领取成功.png",
+            "metadata": {
+              "case": "8 Ball Pool · 亡灵节返场赛季 2026",
+              "folder": "04_8BallPool_Flashback_Dia_de_Muertos_2026",
+              "file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/03_Mariachi骷髅头像领取成功.png",
+              "original": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/原始视频帧/03_Mariachi骷髅头像领取成功.png",
+              "title": "Mariachi骷髅头像领取成功",
+              "kind": "领奖",
+              "note": "实际奖励弹窗，含使用与继续按钮。",
+              "orientation": "横屏补充",
+              "size": [
+                1920,
+                864
+              ],
+              "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=90s",
+              "video_id": "07a1OYTDTxE",
+              "timestamp": "01:30",
+              "seconds": 90.0,
+              "crop_xyxy": null,
+              "sha256_original": "e56dc342e29c191879135746ca0dc0439a4a3465b5fd9ef5412dba03a24774a0"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/03_Mariachi骷髅头像领取成功.png"
+      }
+    }
+  ],
+  "user_inventory": [
+    {
+      "name": "Frame.png",
+      "size": [
+        758,
+        1632
+      ],
+      "bytes": 1238883,
+      "sha256": "23299e3daba11caa8edbd420db77b93980931a723ed68c1ca43a91e3e67766c7"
+    },
+    {
+      "name": "中奖名单1.png",
+      "size": [
+        750,
+        1633
+      ],
+      "bytes": 1412079,
+      "sha256": "1d525f80400a136db319083ac9ef86847429df89d88ba0ccc54c43dfe3935408"
+    },
+    {
+      "name": "中奖弹窗.png",
+      "size": [
+        690,
+        886
+      ],
+      "bytes": 1137044,
+      "sha256": "2400f1e37213bcf986572e177648bd454bf5691cd8bf05a84157bef521652d8b"
+    },
+    {
+      "name": "任务.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 1207805,
+      "sha256": "ee34db831210144f10736f15a84af847dfd1c7a32c19191e20e8a9e20b86a43d"
+    },
+    {
+      "name": "充值弹窗.png",
+      "size": [
+        750,
+        490
+      ],
+      "bytes": 504760,
+      "sha256": "a50d87c7d5d727c3af85c8c18721be0bf71323b3f8324311129a8a23e0c3d14e"
+    },
+    {
+      "name": "充值是否完成.png",
+      "size": [
+        690,
+        300
+      ],
+      "bytes": 332116,
+      "sha256": "85a5a88f51da75e283c48b2fb077d2b5c1de52264dc334c0e5c27d8751a39cd8"
+    },
+    {
+      "name": "分享好友.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 1895654,
+      "sha256": "80157a8bd2f0feb8091b14280d914c30da6972330eb7d6fd17cb196bbf894a65"
+    },
+    {
+      "name": "升级任务.png",
+      "size": [
+        750,
+        1668
+      ],
+      "bytes": 1196373,
+      "sha256": "a966bedd64ce3b8ffe3a946bebe2ee5364c2568f6372dc0b61631d1755f05c3c"
+    },
+    {
+      "name": "奖励详情.png",
+      "size": [
+        758,
+        1632
+      ],
+      "bytes": 1257333,
+      "sha256": "33f5c074c621751383ae38b69bac133ff8ee4992ed6f906c74f82d16b29a7e64"
+    },
+    {
+      "name": "好友邀请.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 1566033,
+      "sha256": "80f32b04efc04d6c92ff09fcc52de58e8ac0e668b5353de13da70edb7a57c86f"
+    },
+    {
+      "name": "悬浮窗.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "bytes": 2492271,
+      "sha256": "5351166192008f607990160d2bbed82314046a5516b5415ba9aaed996d5f51ba"
+    },
+    {
+      "name": "我的奖品.png",
+      "size": [
+        810,
+        2459
+      ],
+      "bytes": 3318224,
+      "sha256": "0c6ba7b8700027a0a28893bf0d03c2abbe8feb532d8c0c740ce5a8e78f781ec3"
+    },
+    {
+      "name": "我的记录-充值记录.png",
+      "size": [
+        758,
+        1632
+      ],
+      "bytes": 1254707,
+      "sha256": "94c42a81ec9c5c1338569642eac5cf5b7dc35efa6644160c3a1007a7e44b9628"
+    },
+    {
+      "name": "我的记录-奖励记录.png",
+      "size": [
+        758,
+        1632
+      ],
+      "bytes": 1241135,
+      "sha256": "4f9916c9f50ea5473fb243dd81ffbbe3b1b71f58b518bf5ec94f1c5ef8d8cca0"
+    },
+    {
+      "name": "我的记录-邀请记录.png",
+      "size": [
+        758,
+        1632
+      ],
+      "bytes": 1246220,
+      "sha256": "adff94f8920c2c181110d9e702e6c08d14c942f577e9f8449080916e4877d731"
+    },
+    {
+      "name": "我的赛车1x.png",
+      "size": [
+        690,
+        1048
+      ],
+      "bytes": 568582,
+      "sha256": "2e678af5bbc0b89d15310966c46c73a963b6e8d346cd32db011f0b5172d955c1"
+    },
+    {
+      "name": "我的赛车2x.png",
+      "size": [
+        690,
+        1048
+      ],
+      "bytes": 574918,
+      "sha256": "6776a4b6330817ae17408037c06eeccf0222d58424a09202de751332f4dc96e7"
+    },
+    {
+      "name": "我的赛车3x.png",
+      "size": [
+        690,
+        1048
+      ],
+      "bytes": 569794,
+      "sha256": "36a45dfd647271a2c1b960a9d383a574ea3d99ea88d01dd156b468273d69a2b6"
+    },
+    {
+      "name": "报名成功.png",
+      "size": [
+        750,
+        1668
+      ],
+      "bytes": 1572034,
+      "sha256": "b5a886c0134376ec5759cfe3e6d9f7fca9b4f9633bad9af01ef49d81598d16aa"
+    },
+    {
+      "name": "排行榜.png",
+      "size": [
+        810,
+        3446
+      ],
+      "bytes": 4933918,
+      "sha256": "1736a3e40db7c8ce96d6d3926f104538841a0c19fbe3d87f69023d55f1119950"
+    },
+    {
+      "name": "提现-滑动固定样式.png",
+      "size": [
+        810,
+        1800
+      ],
+      "bytes": 2496308,
+      "sha256": "1a21cda78bd3c8f86591c3386b6349815910301671f0f6817cedc3b5f8a8f81b"
+    },
+    {
+      "name": "新手指南.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 1725365,
+      "sha256": "fec9ba46a5fd40712e28283638a332e2e2fddbfd5c2984c32a8dbfcb0ad1c6a0"
+    },
+    {
+      "name": "新手指南第一步.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 1371911,
+      "sha256": "cb0e3a18eb72f9304285769dcbd4881019cbf8e2f765b3a312cd13a1a312fab3"
+    },
+    {
+      "name": "新手指南第三步-1.png",
+      "size": [
+        750,
+        1668
+      ],
+      "bytes": 1249763,
+      "sha256": "ebcd42c17c8391889c9346eceae76b757cb7ae36a8eec2ea66ef07079934bf79"
+    },
+    {
+      "name": "新手指南第二步-2.png",
+      "size": [
+        750,
+        1668
+      ],
+      "bytes": 974073,
+      "sha256": "d2dca6f6275a31ed220655f4c56df520954a1914eb1909f00aa9add4194b30a7"
+    },
+    {
+      "name": "活动中心-西班牙语-首充banner.png",
+      "size": [
+        810,
+        2689
+      ],
+      "bytes": 4090906,
+      "sha256": "00dd8b778070837082f793bb9c5d06f3f20d638fbdff3bcd3942a5af46170454"
+    },
+    {
+      "name": "活动中心-西班牙语.png",
+      "size": [
+        810,
+        2536
+      ],
+      "bytes": 3911631,
+      "sha256": "b2615131b8af24d6000c007d6b9393d21f1fd930da8f80207cc34c58ae437b28"
+    },
+    {
+      "name": "活动规则-1.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 1413685,
+      "sha256": "c23a2a65f1fa764e52e123ea19a97dcc0f7da2713a037eaa835dd1de96692e83"
+    },
+    {
+      "name": "活动规则.png",
+      "size": [
+        750,
+        972
+      ],
+      "bytes": 992245,
+      "sha256": "1aa253d1eaadc89302c89a70674cff37f063006fe66d6f7500be6352a1d1e279"
+    },
+    {
+      "name": "签到日历.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 1496589,
+      "sha256": "7140c7bf27d22a7d7ee63e6fcef2939565f6009d6c1dc1c36ed668fd49831887"
+    },
+    {
+      "name": "组队海报.png",
+      "size": [
+        690,
+        1269
+      ],
+      "bytes": 1428709,
+      "sha256": "8dcbdb49b84244316edd077c5174a6d84abe20829b2c50d9dbd612d76a6a8197"
+    },
+    {
+      "name": "获得奖励.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 1520983,
+      "sha256": "01263893532f439757219bb63f91f9e6426e477b5cc12588a2ad51b8927f030e"
+    },
+    {
+      "name": "选择赛车与号码.png",
+      "size": [
+        750,
+        1668
+      ],
+      "bytes": 1132060,
+      "sha256": "fe4b9473c9ee647960aa3977214b11e09b33e93d2b5e6eeeda0dee546df8efe8"
+    },
+    {
+      "name": "邀请海报.png",
+      "size": [
+        750,
+        1334
+      ],
+      "bytes": 1836261,
+      "sha256": "42429fe56bd650c54ce1cb99ffe30eae584aaed81580c99f9642fc73e13bf640"
+    },
+    {
+      "name": "邀请记录.png",
+      "size": [
+        750,
+        1282
+      ],
+      "bytes": 1265918,
+      "sha256": "441bb84d09aa11a0180d579204358f536a5dc9be28d74487924eab146cf9f987"
+    },
+    {
+      "name": "首充礼包.png",
+      "size": [
+        690,
+        1029
+      ],
+      "bytes": 1220660,
+      "sha256": "0e77ed41983298ad2b283173fa9955ab7d601601b66e6ed6d15a15309754a233"
+    },
+    {
+      "name": "首页-1.png",
+      "size": [
+        750,
+        1624
+      ],
+      "bytes": 2416762,
+      "sha256": "6f1317b430e2f0a700f94621d52c73ad4e521072e0bdb78365858f3bd4c9bce9"
+    },
+    {
+      "name": "首页.png",
+      "size": [
+        750,
+        6775
+      ],
+      "bytes": 6561017,
+      "sha256": "eaa8c8087a70e4ed9afd060dda799f7f2f9d65ff9c7d27116942f4f01cb406ee"
+    },
+    {
+      "name": "首页开场引导弹窗.png",
+      "size": [
+        758,
+        1632
+      ],
+      "bytes": 1506974,
+      "sha256": "df9ff2e7561ac2e80f378828e97392bf2273b4a18855e4206de218ce5bda5d21"
+    }
+  ],
+  "source_game_manifest": {
+    "created": "2026-11-26",
+    "scope": "按用户最新筛选保留7款游戏，并追加公开录屏运营界面",
+    "added_count": 22,
+    "game_count": 7,
+    "image_count": 81,
+    "duplicates_removed": [],
+    "games": [
+      {
+        "key": "01_Stumble_Guys",
+        "name": "Stumble Guys",
+        "notes": [
+          "本轮新增 2 张真实录屏界面/状态。以下原批次的缺项说明仅对应原材料；新增来源日期、主题和画幅限制见各卡片。",
+          "图二：已收签到、任务、免费抽奖及官方通行证参考。新版通行证和补偿弹窗无法确认手机采集设备。"
+        ],
+        "count": 12
+      },
+      {
+        "key": "02_Angela_2",
+        "name": "My Talking Angela 2",
+        "notes": [
+          "本轮新增 5 张真实录屏界面/状态。以下原批次的缺项说明仅对应原材料；新增来源日期、主题和画幅限制见各卡片。",
+          "图二：已收每日转盘、奖励展示、广告礼物入口及退出挽留。限时活动仅取得媒体四屏整理图，未取得同一活动的独立全屏序列；报告原图分辨率较低。"
+        ],
+        "count": 12
+      },
+      {
+        "key": "07_Mob_Control",
+        "name": "Mob Control",
+        "notes": [
+          "本轮新增 4 张真实录屏界面/状态。以下原批次的缺项说明仅对应原材料；新增来源日期、主题和画幅限制见各卡片。",
+          "图一：乘数门将抽象数字转换成直观的人群增长；蓝红队伍、炮台、门和城堡组织成纵向目标路径。 可参考：积分翻倍、任务进度、规模成长与新手引导。",
+          "图二：已收每日奖励局部、Lucky Battle成功/失败奖励页。Piggy Race为相册二次截图；活动中心和Space Race为来源整理图，非独立原图。"
+        ],
+        "count": 21
+      },
+      {
+        "key": "08_Zombie_Tsunami",
+        "name": "Zombie Tsunami",
+        "notes": [
+          "本轮新增 3 张真实录屏界面/状态。以下原批次的缺项说明仅对应原材料；新增来源日期、主题和画幅限制见各卡片。",
+          "图二：主要是2014—2017历史任务、刮刮卡。刮卡图带手机外框；缺少新版本签到、限时活动及刮开后的独立结果图。"
+        ],
+        "count": 7
+      },
+      {
+        "key": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "name": "Subway Surfers · 墨西哥赛季 2025",
+        "notes": [
+          "本轮新增 4 张真实录屏界面/状态。以下原批次的缺项说明仅对应原材料；新增来源日期、主题和画幅限制见各卡片。",
+          "图三：2025-10-06 起的 Mexico Halloween 赛季。紫色街景、亡灵节剪纸旗、糖骷髅代币和骷髅脸绘；领奖使用紫金放射光。 未取得独立签到页。Trick or Treat 为墨西哥赛季同期活动，不是墨西哥限定玩法。首页与挑战页源视频仅320×640；领奖UI约498×1080。部分录屏账户资源数值异常，只作UI参考，不据此推断活动成本或正常进度。"
+        ],
+        "count": 12
+      },
+      {
+        "key": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "name": "Temple Run 2 · Dance of the Dead 2026",
+        "notes": [
+          "本轮新增 2 张真实录屏界面/状态。以下原批次的缺项说明仅对应原材料；新增来源日期、主题和画幅限制见各卡片。",
+          "图三：2026年10月版本；录屏发布于2026-10-08。Catrina 骷髅脸绘、万寿菊头饰、节庆裙装；金色奖励轨道搭配紫色亡灵节场景。 仅收录已核实的每日收集任务、通行证奖励进度与已领取状态；未截到独立签到日历、抽奖或弹出式领取成功页。Daily Totems 是每日收集任务，不能当签到。源视频账户资源数值异常，正常服与否无法独立验证；用于UI视觉参考。"
+        ],
+        "count": 8
+      },
+      {
+        "key": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "notes": [
+          "本轮新增 2 张真实录屏界面/状态。以下原批次的缺项说明仅对应原材料；新增来源日期、主题和画幅限制见各卡片。",
+          "图三：2026-10-28—2026-11-04；录屏于2026-11-07上传。紫金色奖励轨道、Mariachi 骷髅头像、宽檐帽、吉他和小号表情。 横屏单列，不伪装成竖屏。已截领奖和开箱；Missions 按钮出现但没有进入任务列表，所以不计任务页。未截到独立签到界面。视频语言为葡萄牙语，主题明确为墨西哥亡灵节；不是墨西哥地区独占的证明。"
+        ],
+        "count": 9
+      }
+    ],
+    "images": [
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "Daily_Reward_Rush签到",
+        "kind": "签到",
+        "nature": "原交付标注：手机界面",
+        "note": "玩家发布的游戏内签到弹窗。横屏手机比例；具体设备和地区未披露，手机端判断基于画面比例。",
+        "source_url": "https://www.reddit.com/r/StumbleGuys/comments/1wiyc3k/why_these_daily_rewards_rush_in_not_appearpopup/",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/02_运营活动界面/01_Daily_Reward_Rush签到.jpg",
+        "size": [
+          1080,
+          498
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "c7ed3ed9f63e26c05032c19e6dc6af422a8f09e902e03ed6047e2a62ce577026",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/01_手机界面/01_Daily_Reward_Rush签到.jpg",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "Daily_Reward_Rush签到",
+              "type": "签到",
+              "url": "https://i.redd.it/0i6ogvthu3qh1.jpg",
+              "source": "https://www.reddit.com/r/StumbleGuys/comments/1wiyc3k/why_these_daily_rewards_rush_in_not_appearpopup/",
+              "note": "玩家发布的游戏内签到弹窗。横屏手机比例；具体设备和地区未披露，手机端判断基于画面比例。",
+              "id": "ops_31",
+              "category": "01_手机界面",
+              "path": "01_Stumble_Guys/01_手机界面/01_Daily_Reward_Rush签到.jpg",
+              "width": 1080,
+              "height": 498,
+              "sha256": "5f9563f7dc6fd2ab5a97ea0c76c6da47d09d7b3fc18d5ed83efa99d877871b99"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "免费抽奖概率弹窗_2022",
+        "kind": "抽奖",
+        "nature": "原交付标注：手机界面",
+        "note": "2022年手机游戏攻略中的免费奖品弹窗，葡萄牙语历史版本。",
+        "source_url": "https://www.techtudo.com.br/dicas-e-tutoriais/2022/06/como-ganhar-gemas-no-stumble-guys-veja-dicas-para-conseguir.ghtml",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/02_运营活动界面/02_免费抽奖概率弹窗_2022.jpg",
+        "size": [
+          1200,
+          716
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "c8f2fe01991ff47f34d5de95ffae10ba22f218c2706ed1ef90d6bd3d6f8a5fc7",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/01_手机界面/02_免费抽奖概率弹窗_2022.jpg",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "免费抽奖概率弹窗_2022",
+              "type": "抽奖",
+              "url": "https://s2-techtudo.glbimg.com/SGAML82pkhgIU0BABBsYCMhj4WA%3D/1200x/smart/filters%3Acover%28%29%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2022/E/o/CFD6VISXG0G5i8OyjU6w/00.png",
+              "source": "https://www.techtudo.com.br/dicas-e-tutoriais/2022/06/como-ganhar-gemas-no-stumble-guys-veja-dicas-para-conseguir.ghtml",
+              "note": "2022年手机游戏攻略中的免费奖品弹窗，葡萄牙语历史版本。",
+              "id": "ops_35",
+              "category": "01_手机界面",
+              "path": "01_Stumble_Guys/01_手机界面/02_免费抽奖概率弹窗_2022.jpg",
+              "width": 1200,
+              "height": 716,
+              "sha256": "6073754b886bdf421970daf5fa18014b18a2ecf34c3d81f862bc6273d6243907"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "周任务里程碑与每日特别任务",
+        "kind": "任务",
+        "nature": "原交付标注：手机界面",
+        "note": "玩家游戏内任务截图，超宽横屏手机比例；具体设备未披露。",
+        "source_url": "https://www.reddit.com/r/StumbleGuys/comments/1nr7bdv/",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/02_运营活动界面/03_周任务里程碑与每日特别任务.jpg",
+        "size": [
+          2712,
+          1220
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "17c0520e06b3ae5970678e239a2e827a570b6a190ea941a480e0a06e7f83de15",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/01_手机界面/03_周任务里程碑与每日特别任务.jpg",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "周任务里程碑与每日特别任务",
+              "type": "任务",
+              "url": "https://i.redd.it/gceq2gxgmjrf1.jpeg",
+              "source": "https://www.reddit.com/r/StumbleGuys/comments/1nr7bdv/",
+              "note": "玩家游戏内任务截图，超宽横屏手机比例；具体设备未披露。",
+              "id": "ops_40",
+              "category": "01_手机界面",
+              "path": "01_Stumble_Guys/01_手机界面/03_周任务里程碑与每日特别任务.jpg",
+              "width": 2712,
+              "height": 1220,
+              "sha256": "b889820287290b13c89f07905ad8e9529efe22042d1f02734651a576fb5ea9a8"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "每日任务_官方历史界面",
+        "kind": "任务",
+        "nature": "补充参考／拼图或局部",
+        "note": "官方历史任务截图；采集设备未披露。",
+        "source_url": "https://stumbleguys.helpshift.com/hc/en/4-stumble-guys/faq/117-what-are-missions/",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/03_补充参考/04_每日任务_官方历史界面.jpg",
+        "size": [
+          2242,
+          1080
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "1c800e43af99635a30e2d298a97fe56115e1661c3c35071cbd72f1499efdef95",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/03_补充参考_非完整手机截图/04_每日任务_官方历史界面.jpg",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "每日任务_官方历史界面",
+              "type": "任务",
+              "url": "https://d2duuy9yo5pldo.cloudfront.net/stumbleguys/7f687fb8-9f21-4095-8812-b02cb6b98ecf.jpg",
+              "source": "https://stumbleguys.helpshift.com/hc/en/4-stumble-guys/faq/117-what-are-missions/",
+              "note": "官方历史任务截图；采集设备未披露。",
+              "id": "ops_30",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "01_Stumble_Guys/03_补充参考_非完整手机截图/04_每日任务_官方历史界面.jpg",
+              "width": 2242,
+              "height": 1080,
+              "sha256": "7353d0f2c0479136fd24042028292f01bce6463c8b4add0c3ae6ddad22eac692"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "新版每日任务",
+        "kind": "任务",
+        "nature": "补充参考／拼图或局部",
+        "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+        "source_url": "https://www.stumbleguys.com/vi/news/update100",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/03_补充参考/05_新版每日任务.png",
+        "size": [
+          1289,
+          304
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "54afb5d8b02dabdf8a510e7083784246c1a84032714e2e48a3121971346624b1",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/03_补充参考_非完整手机截图/05_新版每日任务.png",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "新版每日任务",
+              "type": "任务",
+              "url": "https://live-assets2.web.stumbleguys.com/cms/12_Daily_Missions_30fade0561.png",
+              "source": "https://www.stumbleguys.com/vi/news/update100",
+              "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+              "id": "ops_41",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "01_Stumble_Guys/03_补充参考_非完整手机截图/05_新版每日任务.png",
+              "width": 1289,
+              "height": 304,
+              "sha256": "9575929eb480edbc63b29886f9208396baab9c31b981826d40786734e0023af1"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "赛季任务",
+        "kind": "任务",
+        "nature": "补充参考／拼图或局部",
+        "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+        "source_url": "https://www.stumbleguys.com/vi/news/update100",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/03_补充参考/06_赛季任务.png",
+        "size": [
+          1256,
+          291
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "a3db9d2e77fba82ab19daf7f1024e10cf90e2abe4f58884c8fb3ff6e5bd9a306",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/03_补充参考_非完整手机截图/06_赛季任务.png",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "赛季任务",
+              "type": "任务",
+              "url": "https://live-assets2.web.stumbleguys.com/cms/13_Seasonal_Missions_701fc043e6.png",
+              "source": "https://www.stumbleguys.com/vi/news/update100",
+              "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+              "id": "ops_42",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "01_Stumble_Guys/03_补充参考_非完整手机截图/06_赛季任务.png",
+              "width": 1256,
+              "height": 291,
+              "sha256": "c7e4b1dadc988ea71f32fbe0772eba5ae0adbf7cb4f1547e80ac96641bcc5967"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "豪华通行证任务",
+        "kind": "任务",
+        "nature": "补充参考／拼图或局部",
+        "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+        "source_url": "https://www.stumbleguys.com/vi/news/update100",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/03_补充参考/07_豪华通行证任务.png",
+        "size": [
+          512,
+          318
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "1761e139b20c0c83bc471f2841c6570b8a6fd5e528c4fca65f0950a2bc929960",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/03_补充参考_非完整手机截图/07_豪华通行证任务.png",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "豪华通行证任务",
+              "type": "任务",
+              "url": "https://live-assets2.web.stumbleguys.com/cms/14_Deluxe_Missions_5fc32cc14a.png",
+              "source": "https://www.stumbleguys.com/vi/news/update100",
+              "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+              "id": "ops_43",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "01_Stumble_Guys/03_补充参考_非完整手机截图/07_豪华通行证任务.png",
+              "width": 512,
+              "height": 318,
+              "sha256": "d022dc217165942a245547d0e77ee37f4628fc848ba57b27484d8c80380686c1"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "通行证奖励轨道_A",
+        "kind": "通行证",
+        "nature": "补充参考／拼图或局部",
+        "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+        "source_url": "https://www.stumbleguys.com/vi/news/update100",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/03_补充参考/08_通行证奖励轨道_A.png",
+        "size": [
+          2253,
+          1261
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "28c060314a8a26fa904ddae07e5b28d1f95785edc523b80bf526c43f2c804ec1",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/03_补充参考_非完整手机截图/08_通行证奖励轨道_A.png",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "通行证奖励轨道_A",
+              "type": "通行证",
+              "url": "https://live-assets2.web.stumbleguys.com/cms/9_New_Stumble_Pass_A_730153ccc7.png",
+              "source": "https://www.stumbleguys.com/vi/news/update100",
+              "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+              "id": "ops_44",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "01_Stumble_Guys/03_补充参考_非完整手机截图/08_通行证奖励轨道_A.png",
+              "width": 2253,
+              "height": 1261,
+              "sha256": "5251f3752a45e4f531a03fa03d08dc078337fc2b5fd5b55237085bc0cc162432"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "通行证奖励轨道_B",
+        "kind": "通行证",
+        "nature": "补充参考／拼图或局部",
+        "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+        "source_url": "https://www.stumbleguys.com/vi/news/update100",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/03_补充参考/09_通行证奖励轨道_B.png",
+        "size": [
+          2254,
+          1269
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "3bc86ba3185d321c3ee456600c02cd4ad602940ae63d5602f7910f32d36dd4c7",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/03_补充参考_非完整手机截图/09_通行证奖励轨道_B.png",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "通行证奖励轨道_B",
+              "type": "通行证",
+              "url": "https://live-assets2.web.stumbleguys.com/cms/9_New_Stumble_Pass_B_c402ccbdcc.png",
+              "source": "https://www.stumbleguys.com/vi/news/update100",
+              "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+              "id": "ops_45",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "01_Stumble_Guys/03_补充参考_非完整手机截图/09_通行证奖励轨道_B.png",
+              "width": 2254,
+              "height": 1269,
+              "sha256": "ae18babb79dc2159f7bb005460b41657f1b9f2bdae5b0e91476332271a37dced"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "更新补偿5000代币弹窗",
+        "kind": "奖励弹窗",
+        "nature": "补充参考／拼图或局部",
+        "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+        "source_url": "https://www.stumbleguys.com/vi/news/update100",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "01_Stumble_Guys/03_补充参考/10_更新补偿5000代币弹窗.png",
+        "size": [
+          2254,
+          1267
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "3eecb7619f7750c61e07fc26cdd10b51edf2faece84fccea5217527072649bac",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "01_Stumble_Guys/03_补充参考_非完整手机截图/10_更新补偿5000代币弹窗.png",
+            "metadata": {
+              "game": "01_Stumble_Guys",
+              "label": "更新补偿5000代币弹窗",
+              "type": "奖励弹窗",
+              "url": "https://live-assets2.web.stumbleguys.com/cms/2_5_5000_Tokens_45442100a7.png",
+              "source": "https://www.stumbleguys.com/vi/news/update100",
+              "note": "官方0.100.0更新说明中的游戏UI；采集设备未披露，列为补充参考",
+              "id": "ops_47",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "01_Stumble_Guys/03_补充参考_非完整手机截图/10_更新补偿5000代币弹窗.png",
+              "width": 2254,
+              "height": 1267,
+              "sha256": "5fd00c181f02b0a1767727b2967da2295108ba51f47df2fb206f116fb9f7091f"
+            }
+          }
+        ]
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "赛季碎片转盘_奖池概率与抽取数量",
+        "kind": "抽奖",
+        "nature": "本轮新增／公开录屏UI（设备未确认）",
+        "note": "2026赛季碎片转盘，显示概率表及抽取数量。源录屏为横屏，具体运行设备未确认，保留作者水印。；录屏发布 2026-07-16，时间点 00:02。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=5PTli9vQAiY&t=2s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "01_Stumble_Guys/05_本轮新增_签到任务抽奖领奖/11_赛季碎片转盘_奖池概率与抽取数量.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "f4b917ddfd25a929b1afbd11c1e6bd56bcb73cea5686c53b8454b47c6efeaf68",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/5PTli9vQAiY_2.png",
+            "metadata": {
+              "video_id": "5PTli9vQAiY",
+              "video_title": "NEW SEASON SHARD WHEEL OPENINGS #stumbleguys #mangyellow",
+              "uploader": "Namor Gaming",
+              "upload_date": "2026-07-16",
+              "timestamp": "00:02",
+              "seconds": 2,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "01_Stumble_Guys/04_原始录屏帧/11_赛季碎片转盘_奖池概率与抽取数量.png",
+        "is_new": true
+      },
+      {
+        "game": "01_Stumble_Guys",
+        "game_name": "Stumble Guys",
+        "title": "Ancient_Guy_碎片集齐与角色奖励",
+        "kind": "奖励 | 领奖",
+        "nature": "本轮新增／公开录屏UI（设备未确认）",
+        "note": "碎片集齐后的 Completed 奖励状态，古文明造型角色。源录屏横屏且局部边缘被作者裁切，设备未确认，保留水印。；录屏发布 2026-07-16，时间点 00:50。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=5PTli9vQAiY&t=50s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "01_Stumble_Guys/05_本轮新增_签到任务抽奖领奖/12_Ancient_Guy_碎片集齐与角色奖励.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "20ce0d3415c20280f9671984fcf06fc0fcdf320e639c2d257757945c63d9b47c",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/5PTli9vQAiY_50.png",
+            "metadata": {
+              "video_id": "5PTli9vQAiY",
+              "video_title": "NEW SEASON SHARD WHEEL OPENINGS #stumbleguys #mangyellow",
+              "uploader": "Namor Gaming",
+              "upload_date": "2026-07-16",
+              "timestamp": "00:50",
+              "seconds": 50,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "01_Stumble_Guys/04_原始录屏帧/12_Ancient_Guy_碎片集齐与角色奖励.png",
+        "is_new": true
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "每日奖励转盘_礼盒倒计时",
+        "kind": "抽奖",
+        "nature": "原交付标注：手机界面",
+        "note": "历史报告第147页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+        "source_url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=147",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "02_Angela_2/02_运营活动界面/02_每日奖励转盘_礼盒倒计时.jpg",
+        "size": [
+          242,
+          512
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "83b166f6cf7db7353953313c0fb0f7a8b7acb99bba5380de46334b09d58d3ed1",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "02_Angela_2/01_手机界面/02_每日奖励转盘_礼盒倒计时.jpg",
+            "metadata": {
+              "id": "pdf_147_3",
+              "game": "02_Angela_2",
+              "label": "每日奖励转盘_礼盒倒计时",
+              "type": "抽奖",
+              "source": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=147",
+              "url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf",
+              "category": "01_手机界面",
+              "note": "历史报告第147页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+              "path": "02_Angela_2/01_手机界面/02_每日奖励转盘_礼盒倒计时.jpg",
+              "width": 242,
+              "height": 512,
+              "sha256": "d33edee0b974945d515344cbcc016cdae41458f7684fcf25f36deffccb575f49"
+            }
+          }
+        ]
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "转盘金币奖励展示",
+        "kind": "奖励弹窗",
+        "nature": "原交付标注：手机界面",
+        "note": "历史报告第147页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+        "source_url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=147",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "02_Angela_2/02_运营活动界面/03_转盘金币奖励展示.jpg",
+        "size": [
+          242,
+          512
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "0a5b205f36159d6b939cafd3e61e81de2b7f6752c82ddbb7604237a5db4d09d9",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "02_Angela_2/01_手机界面/03_转盘金币奖励展示.jpg",
+            "metadata": {
+              "id": "pdf_147_2",
+              "game": "02_Angela_2",
+              "label": "转盘金币奖励展示",
+              "type": "奖励弹窗",
+              "source": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=147",
+              "url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf",
+              "category": "01_手机界面",
+              "note": "历史报告第147页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+              "path": "02_Angela_2/01_手机界面/03_转盘金币奖励展示.jpg",
+              "width": 242,
+              "height": 512,
+              "sha256": "b8ac77777d58c583368598daa6e01e6e527213e8d15f8f8ca381c5260bda4f36"
+            }
+          }
+        ]
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "首页广告礼物入口",
+        "kind": "活动入口",
+        "nature": "原交付标注：手机界面",
+        "note": "历史报告第181页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+        "source_url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=181",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "02_Angela_2/02_运营活动界面/04_首页广告礼物入口.jpg",
+        "size": [
+          242,
+          512
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "965225b908ebece8601b34f4f9924ede3017f34f7959af12892a2b3fa1b6fd16",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "02_Angela_2/01_手机界面/04_首页广告礼物入口.jpg",
+            "metadata": {
+              "id": "pdf_181_1",
+              "game": "02_Angela_2",
+              "label": "首页广告礼物入口",
+              "type": "活动入口",
+              "source": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=181",
+              "url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf",
+              "category": "01_手机界面",
+              "note": "历史报告第181页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+              "path": "02_Angela_2/01_手机界面/04_首页广告礼物入口.jpg",
+              "width": 242,
+              "height": 512,
+              "sha256": "4546e070fc99157bf45bdcfe25e80ece6b55ead289c73b44b15f7379f9f255ae"
+            }
+          }
+        ]
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "退出挽留弹窗",
+        "kind": "挽留弹窗",
+        "nature": "原交付标注：手机界面",
+        "note": "历史报告第181页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+        "source_url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=181",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "02_Angela_2/02_运营活动界面/05_退出挽留弹窗.jpg",
+        "size": [
+          242,
+          512
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "c768b163c7e745fd8a85ecada474c088b9f58fff1ea5020f68bf3fcec9b8bd08",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "02_Angela_2/01_手机界面/05_退出挽留弹窗.jpg",
+            "metadata": {
+              "id": "pdf_181_0",
+              "game": "02_Angela_2",
+              "label": "退出挽留弹窗",
+              "type": "挽留弹窗",
+              "source": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf#page=181",
+              "url": "https://democraticmedia.org/assets/ftc-2022-0053-1144_attachment_1.pdf",
+              "category": "01_手机界面",
+              "note": "历史报告第181页内嵌手机游戏截图，直接提取原图；242×512，原始分辨率较低，含手势提示。不是当前版本采集。",
+              "path": "02_Angela_2/01_手机界面/05_退出挽留弹窗.jpg",
+              "width": 242,
+              "height": 512,
+              "sha256": "35a6cbbccbe8736a0814ef8165f5376ab03fa897167cd05d9ee1e040c08ee470"
+            }
+          }
+        ]
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "食物奖励展示",
+        "kind": "奖励弹窗",
+        "nature": "上批手机素材复用",
+        "note": "从上一批交付的Android实界面中复用，按奖励机制重新归档，不计新增图片；不代表限时运营活动。",
+        "source_url": "https://my-talking-angela-2.en.uptodown.com/android",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "02_Angela_2/02_运营活动界面/06_食物奖励展示.jpg",
+        "size": [
+          369,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "c706458b5da34896b8c05fc476cb1f3360a7c3b39470f9c4a1c2d6951089cedd",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "02_Angela_2/02_上一批奖励界面_复用/06_食物奖励展示.jpg",
+            "metadata": {
+              "id": "reuse_02_Angela_2_6",
+              "game": "02_Angela_2",
+              "label": "食物奖励展示",
+              "type": "奖励弹窗",
+              "source": "https://my-talking-angela-2.en.uptodown.com/android",
+              "url": "https://img.utdstc.com/screen/7c0/be9/7c0be9e69ce474e8a051480bd9f38364ee5bb10eb6108a2ec4015cc87f694da2:800",
+              "category": "02_上一批奖励界面_复用",
+              "note": "从上一批交付的Android实界面中复用，按奖励机制重新归档，不计新增图片；不代表限时运营活动。",
+              "path": "02_Angela_2/02_上一批奖励界面_复用/06_食物奖励展示.jpg",
+              "width": null,
+              "height": null,
+              "sha256": "d9ec4616ad70a7bb77f6ddc970588d7ffa5ab1604ea7b37da6eafffce7f8602a"
+            }
+          }
+        ]
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "升级礼物展示",
+        "kind": "奖励弹窗",
+        "nature": "上批手机素材复用",
+        "note": "从上一批交付的Android实界面中复用，按奖励机制重新归档，不计新增图片；不代表限时运营活动。",
+        "source_url": "https://my-talking-angela-2.en.uptodown.com/android",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "02_Angela_2/02_运营活动界面/07_升级礼物展示.jpg",
+        "size": [
+          369,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "8cde28c41ac02d376b7ae8860a57bdecf79c59ab7bb347e193b691bcdb2b1860",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "02_Angela_2/02_上一批奖励界面_复用/07_升级礼物展示.jpg",
+            "metadata": {
+              "id": "reuse_02_Angela_2_8",
+              "game": "02_Angela_2",
+              "label": "升级礼物展示",
+              "type": "奖励弹窗",
+              "source": "https://my-talking-angela-2.en.uptodown.com/android",
+              "url": "https://img.utdstc.com/screen/ec2/785/ec278585156cbebc3b5e925d24fa05b82bab04ab741b7165a58c8e3a4641a1c1:800",
+              "category": "02_上一批奖励界面_复用",
+              "note": "从上一批交付的Android实界面中复用，按奖励机制重新归档，不计新增图片；不代表限时运营活动。",
+              "path": "02_Angela_2/02_上一批奖励界面_复用/07_升级礼物展示.jpg",
+              "width": null,
+              "height": null,
+              "sha256": "ff060272998822cf7edf2e30507b2a16c721e9457b8da40b89777bd33c10c89c"
+            }
+          }
+        ]
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "Party_with_a_Friend活动流程",
+        "kind": "限时活动",
+        "nature": "补充参考／拼图或局部",
+        "note": "2024年Party with a Friend活动的四屏整理图，来自媒体采访。带外框及排版，非单张手机原图。",
+        "source_url": "https://gamingonphone.com/interviews/outfit7-my-talking-angela-2-silina-senica-pintar-interview/",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "02_Angela_2/03_补充参考/01_Party_with_a_Friend活动流程.jpg",
+        "size": [
+          1200,
+          600
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "b4607cd5821b35d60b34ef71d5e172d21c06198d8679823c678e793bf9dd8e3d",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "02_Angela_2/03_补充参考_非完整手机截图/01_Party_with_a_Friend活动流程.jpg",
+            "metadata": {
+              "game": "02_Angela_2",
+              "label": "Party_with_a_Friend活动流程",
+              "type": "限时活动",
+              "url": "https://i0.wp.com/gamingonphone.com/wp-content/uploads/2024/11/Party-with-a-Friend-stages.jpg",
+              "source": "https://gamingonphone.com/interviews/outfit7-my-talking-angela-2-silina-senica-pintar-interview/",
+              "note": "2024年Party with a Friend活动的四屏整理图，来自媒体采访。带外框及排版，非单张手机原图。",
+              "id": "ops_018",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "02_Angela_2/03_补充参考_非完整手机截图/01_Party_with_a_Friend活动流程.jpg",
+              "width": 1200,
+              "height": 600,
+              "sha256": "621363d7582f2759462138801b69ad950eda269b64d1758f96499aeaf20652f9"
+            }
+          }
+        ]
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "Miraculous_限时奖励进度与九宫格",
+        "kind": "限时 | 任务 | 奖励",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "Miraculous联动；葡萄牙语UI。仅裁掉作者两侧装饰栏，保留顶部署名；源视频已横向拉宽手机画面，未擅自重建比例。显示活动倒计时、代币进度与奖励格；不是独立签到页。；录屏发布 2026-01-24，时间点 20:10。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=CujH2EFmKJ4&t=1210s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "02_Angela_2/05_本轮新增_签到任务抽奖领奖/08_Miraculous_限时奖励进度与九宫格.png",
+        "size": [
+          646,
+          720
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "19d061fc38f8d5fdf49f80d089d12534800094e897db700214528385b5915450",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/CujH2EFmKJ4_1210.png",
+            "metadata": {
+              "video_id": "CujH2EFmKJ4",
+              "video_title": "My Talking Angela 2 Lunar New Year update Pack K-Pop Costumes unlocked & Miraculous Ladybug event",
+              "uploader": "APKEGAMES",
+              "upload_date": "2026-01-24",
+              "timestamp": "20:10",
+              "seconds": 1210,
+              "crop": [
+                318,
+                0,
+                964,
+                720
+              ],
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "02_Angela_2/04_原始录屏帧/08_Miraculous_限时奖励进度与九宫格.png",
+        "is_new": true
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "Miraculous_活动奖励转盘",
+        "kind": "抽奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "Miraculous联动；葡萄牙语UI。仅裁掉作者两侧装饰栏，保留顶部署名；源视频已横向拉宽手机画面，未擅自重建比例。转盘停止后可读奖项及指针。；录屏发布 2026-01-24，时间点 20:25。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=CujH2EFmKJ4&t=1225s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "02_Angela_2/05_本轮新增_签到任务抽奖领奖/09_Miraculous_活动奖励转盘.png",
+        "size": [
+          646,
+          720
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "957547fd3f1fff63a5c3747080f06cab2f46edf4788717dcdfbc8b7bca7d6dd6",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/CujH2EFmKJ4_1225.png",
+            "metadata": {
+              "video_id": "CujH2EFmKJ4",
+              "video_title": "My Talking Angela 2 Lunar New Year update Pack K-Pop Costumes unlocked & Miraculous Ladybug event",
+              "uploader": "APKEGAMES",
+              "upload_date": "2026-01-24",
+              "timestamp": "20:25",
+              "seconds": 1225,
+              "crop": [
+                318,
+                0,
+                964,
+                720
+              ],
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "02_Angela_2/04_原始录屏帧/09_Miraculous_活动奖励转盘.png",
+        "is_new": true
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "Miraculous_15枚活动代币奖励",
+        "kind": "奖励 | 领奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "Miraculous联动；葡萄牙语UI。仅裁掉作者两侧装饰栏，保留顶部署名；源视频已横向拉宽手机画面，未擅自重建比例。全屏奖励展示，显示15枚联动代币及顶部活动进度。；录屏发布 2026-01-24，时间点 20:35。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=CujH2EFmKJ4&t=1235s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "02_Angela_2/05_本轮新增_签到任务抽奖领奖/10_Miraculous_15枚活动代币奖励.png",
+        "size": [
+          646,
+          720
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "f16a181304d6b0f9926cf5cc3cf3abdd6d905c1df23aed7cca0725b3f178bd4e",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/CujH2EFmKJ4_1235.png",
+            "metadata": {
+              "video_id": "CujH2EFmKJ4",
+              "video_title": "My Talking Angela 2 Lunar New Year update Pack K-Pop Costumes unlocked & Miraculous Ladybug event",
+              "uploader": "APKEGAMES",
+              "upload_date": "2026-01-24",
+              "timestamp": "20:35",
+              "seconds": 1235,
+              "crop": [
+                318,
+                0,
+                964,
+                720
+              ],
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "02_Angela_2/04_原始录屏帧/10_Miraculous_15枚活动代币奖励.png",
+        "is_new": true
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "Miraculous_选择你的奖励",
+        "kind": "奖励 | 领奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "Miraculous联动；葡萄牙语UI。仅裁掉作者两侧装饰栏，保留顶部署名；源视频已横向拉宽手机画面，未擅自重建比例。显示 Escolha sua recompensa（选择你的奖励）和九宫格。；录屏发布 2026-01-24，时间点 20:40。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=CujH2EFmKJ4&t=1240s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "02_Angela_2/05_本轮新增_签到任务抽奖领奖/11_Miraculous_选择你的奖励.png",
+        "size": [
+          646,
+          720
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "f2b4b31bb3710345e075baacc763c38f2eec2ccef600edb990bfc935208947e9",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/CujH2EFmKJ4_1240.png",
+            "metadata": {
+              "video_id": "CujH2EFmKJ4",
+              "video_title": "My Talking Angela 2 Lunar New Year update Pack K-Pop Costumes unlocked & Miraculous Ladybug event",
+              "uploader": "APKEGAMES",
+              "upload_date": "2026-01-24",
+              "timestamp": "20:40",
+              "seconds": 1240,
+              "crop": [
+                318,
+                0,
+                964,
+                720
+              ],
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "02_Angela_2/04_原始录屏帧/11_Miraculous_选择你的奖励.png",
+        "is_new": true
+      },
+      {
+        "game": "02_Angela_2",
+        "game_name": "My Talking Angela 2",
+        "title": "Miraculous_才艺挑战完成奖励",
+        "kind": "任务 | 奖励",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "Miraculous联动；葡萄牙语UI。仅裁掉作者两侧装饰栏，保留顶部署名；源视频已横向拉宽手机画面，未擅自重建比例。才艺表演结束后评委台显示10枚活动代币；属于完成反馈，不是任务清单。；录屏发布 2026-01-24，时间点 22:25。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=CujH2EFmKJ4&t=1345s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "02_Angela_2/05_本轮新增_签到任务抽奖领奖/12_Miraculous_才艺挑战完成奖励.png",
+        "size": [
+          646,
+          720
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "95c5b2440ab95acb72b1eb6a6e1a5c17d5afdd5b089a4cfd744db06135bcbb7b",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/CujH2EFmKJ4_1345.png",
+            "metadata": {
+              "video_id": "CujH2EFmKJ4",
+              "video_title": "My Talking Angela 2 Lunar New Year update Pack K-Pop Costumes unlocked & Miraculous Ladybug event",
+              "uploader": "APKEGAMES",
+              "upload_date": "2026-01-24",
+              "timestamp": "22:25",
+              "seconds": 1345,
+              "crop": [
+                318,
+                0,
+                964,
+                720
+              ],
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "02_Angela_2/04_原始录屏帧/12_Miraculous_才艺挑战完成奖励.png",
+        "is_new": true
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "乘数门教学",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/01_乘数门教学.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "379a6257b68574fe1d16a25cbbc9b2375b273822ef4e51770232ae32c87c6170",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/02_乘数门教学.jpg",
+            "metadata": {
+              "id": 2,
+              "path": "07_Mob_Control/03_玩法与任务/02_乘数门教学.jpg",
+              "label": "乘数门教学",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/408/ea4/408ea4c5d43454aaf698f8517d08e78c1209dc248e0815aa2165647bb3429e9f:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "9d595bde1f535b8d200021706ad08502ac1d17f716050bac5e62fe88b4831bcb",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "人群推门进度",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/02_人群推门进度.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "cb62727e951d71ef917239917f886c65c857bd026ccf6ef04f12a2d6373f12b2",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/03_人群推门进度.jpg",
+            "metadata": {
+              "id": 3,
+              "path": "07_Mob_Control/03_玩法与任务/03_人群推门进度.jpg",
+              "label": "人群推门进度",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/e91/738/e9173854b4a7755294a9ff96f1fe4999968869a0a293562c6f849d3de9e194c9:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "5eab70fc59af85b2f1eaf49b9b296935309aecea27268578c7d671cf52b81ec3",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "大规模人群推进",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/03_大规模人群推进.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "b4f8056e0c70bb22db18933bb2199fe45d2e38c5e2da02f3c32e1006424b2ecb",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/04_大规模人群推进.jpg",
+            "metadata": {
+              "id": 4,
+              "path": "07_Mob_Control/03_玩法与任务/04_大规模人群推进.jpg",
+              "label": "大规模人群推进",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/575/161/575161b95e8802b345eaab482b680607930340316864578a44c69361146a8e6d:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "1ca0190bfa3eacdf2f80760485ee2f86941e186eb73aa125f81f91ff5a8b4094",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "占领目标",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/04_占领目标.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "8c252e5ba47b469d7f48b8dc95357fed7b97069834ba16891888b3d158c2e920",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/05_占领目标.jpg",
+            "metadata": {
+              "id": 5,
+              "path": "07_Mob_Control/03_玩法与任务/05_占领目标.jpg",
+              "label": "占领目标",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/868/2f6/8682f6550875de3d6c2dda8cb5c147a7be2e9d42db79bfe6641b5c07a51a0bbb:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "0e0f610c780f0dd0aeaa8a40e53c4b31b1ebc17fb09567cbb5a0844f5a9eea7a",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "新炮台关卡",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/05_新炮台关卡.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "6dbb24a7050cb49cb5adb0f7db15acce5585a0d30d794b4bda2bf67865e911ad",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/06_新炮台关卡.jpg",
+            "metadata": {
+              "id": 6,
+              "path": "07_Mob_Control/03_玩法与任务/06_新炮台关卡.jpg",
+              "label": "新炮台关卡",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/428/951/428951924b495b1c71ff13e934d323539d207de5682c5d1f1e5ce45e7d1edc7f:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "69dceb9088db32da1ac1600dfbfec81b0e4c8d8eb1b5463c10e1aaec328f79f6",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "蓝红人群交战",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/06_蓝红人群交战.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "9bd4893d79d055931e467fd38d5949afab809e353f9838cc7574815ce8cb3e3f",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/07_蓝红人群交战.jpg",
+            "metadata": {
+              "id": 7,
+              "path": "07_Mob_Control/03_玩法与任务/07_蓝红人群交战.jpg",
+              "label": "蓝红人群交战",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/980/ca7/980ca7d43aba4687de639e1e90400416c0cf8a334766f42afecfb74049e09b61:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "843addcd07394f00061eb55097af64e9a449e04a99626e7acd8e9b911d389854",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "保护炮台提示",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/07_保护炮台提示.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "ea36492e184f3c921cecf745cfecb298602eeb38ba67fa1e544e3ebcbcedbb83",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/08_保护炮台提示.jpg",
+            "metadata": {
+              "id": 8,
+              "path": "07_Mob_Control/03_玩法与任务/08_保护炮台提示.jpg",
+              "label": "保护炮台提示",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/8c7/9ce/8c79ce3ab7697bb38e42292c13e175a6c4859cd02f3cdc37896dd992ea525273:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "1f4961dca988923f0f181d86437602d11cb7c4f87e6675a543ba07c8bfe16722",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "特殊单位解锁",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/08_特殊单位解锁.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "cb9118ee81fdd2200f6cb7859d09506305d347fac88f9dab067d238eef544b09",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/09_特殊单位解锁.jpg",
+            "metadata": {
+              "id": 9,
+              "path": "07_Mob_Control/03_玩法与任务/09_特殊单位解锁.jpg",
+              "label": "特殊单位解锁",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/615/135/61513507489d9263b2017ade7f7ea96c14af14796fca755749c9ce1c610372ac:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "c49829210bc1ccae707d84734bf0c0970c754269d263d88908a3afbab10179d6",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "特殊单位推进",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/09_特殊单位推进.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "820ebb37a438be172a2ea1f27259808ccc6d72553e552e133f71ca6d8361e923",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/10_特殊单位推进.jpg",
+            "metadata": {
+              "id": 10,
+              "path": "07_Mob_Control/03_玩法与任务/10_特殊单位推进.jpg",
+              "label": "特殊单位推进",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/19e/b91/19eb911ce829ac22c9ea9c41ad8c1c6d5b55b1b44e8afc78c9e91ac37d5295a6:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "ecfb04474601cc2f5cdcb382d2bd9e40568db7ede675f5180a8689a1d112f070",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "推门目标与长按提示",
+        "kind": "玩法与任务",
+        "nature": "公开手机截图",
+        "note": "第三方公开手机游戏截图；图片具体版本与拍摄日期未标明，可能为历史版本",
+        "source_url": "https://mob-control.en.uptodown.com/android",
+        "group": "01_玩法与游戏界面",
+        "origin_set": "Mexico_Creative_Games_2026-11-26",
+        "file": "07_Mob_Control/01_玩法与游戏界面/10_推门目标与长按提示.jpg",
+        "size": [
+          360,
+          800
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "451c9227752eeb240f0845bd0fe1168df033137f3475e148f33e5cf290a563b0",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Creative_Games_2026-11-26",
+            "input_file": "07_Mob_Control/03_玩法与任务/11_推门目标与长按提示.jpg",
+            "metadata": {
+              "id": 11,
+              "path": "07_Mob_Control/03_玩法与任务/11_推门目标与长按提示.jpg",
+              "label": "推门目标与长按提示",
+              "group": "玩法与任务",
+              "url": "https://img.utdstc.com/screen/12c/28b/12c28b297570ea85dacf34a8b062d777bfad349e3b61d24b8ebe9897d05754a2:800",
+              "source": "https://mob-control.en.uptodown.com/android",
+              "hash": "dca1b5b4479a71480795e6b2d695c631d4a94afd5bd0147e962eb750e8746daf",
+              "sourceType": "第三方公开手机游戏截图",
+              "versionNote": "图片具体版本与拍摄日期未标明，可能为历史版本"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "Lucky_Battle失败保留奖励弹窗",
+        "kind": "奖励弹窗",
+        "nature": "原交付标注：手机界面",
+        "note": "玩家手机游戏截图，历史版",
+        "source_url": "https://www.reddit.com/r/mobcontrolgame/comments/1d3g1ej/",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "07_Mob_Control/02_运营活动界面/11_Lucky_Battle失败保留奖励弹窗.jpg",
+        "size": [
+          1080,
+          2052
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "a8ee7786cc2504503da11b95417864d8a5877d03c9b07e2a805754fdb1e40ef6",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "07_Mob_Control/01_手机界面/01_Lucky_Battle失败保留奖励弹窗.jpg",
+            "metadata": {
+              "game": "07_Mob_Control",
+              "label": "Lucky_Battle失败保留奖励弹窗",
+              "type": "奖励弹窗",
+              "url": "https://i.redd.it/kif165he4e3d1.jpeg",
+              "source": "https://www.reddit.com/r/mobcontrolgame/comments/1d3g1ej/",
+              "note": "玩家手机游戏截图，历史版",
+              "id": "ops_36",
+              "category": "01_手机界面",
+              "path": "07_Mob_Control/01_手机界面/01_Lucky_Battle失败保留奖励弹窗.jpg",
+              "width": 1080,
+              "height": 2052,
+              "sha256": "89f31d79cb5fc72e3da316ff0d69c453be193018e8c936a94920a7f9f278fbaa"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "Lucky_Battle阶段胜利与领取",
+        "kind": "奖励弹窗",
+        "nature": "原交付标注：手机界面",
+        "note": "2026年1月玩家手机截图；帖子描述手机发热",
+        "source_url": "https://www.reddit.com/r/mobcontrolgame/comments/1q87436/lucky_battle_jan_2026/",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "07_Mob_Control/02_运营活动界面/12_Lucky_Battle阶段胜利与领取.jpg",
+        "size": [
+          1080,
+          2340
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "2f771d1a4c7fe6f53034ea318295631ce4f7ae7f78e54b5037372e96763eebc4",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "07_Mob_Control/01_手机界面/02_Lucky_Battle阶段胜利与领取.jpg",
+            "metadata": {
+              "game": "07_Mob_Control",
+              "label": "Lucky_Battle阶段胜利与领取",
+              "type": "奖励弹窗",
+              "url": "https://i.redd.it/9at94tfzibcg1.jpeg",
+              "source": "https://www.reddit.com/r/mobcontrolgame/comments/1q87436/lucky_battle_jan_2026/",
+              "note": "2026年1月玩家手机截图；帖子描述手机发热",
+              "id": "ops_37",
+              "category": "01_手机界面",
+              "path": "07_Mob_Control/01_手机界面/02_Lucky_Battle阶段胜利与领取.jpg",
+              "width": 1080,
+              "height": 2340,
+              "sha256": "8636f0f49d1212eb1f161103e5e5f3247b8b9be13fcfa8053d898464a463aac3"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "每日与每周奖励进度",
+        "kind": "签到",
+        "nature": "原交付标注：手机界面",
+        "note": "2023年玩家截图，具体手机型号未披露",
+        "source_url": "https://www.reddit.com/r/mobcontrolgame/comments/178d4aw/",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "07_Mob_Control/02_运营活动界面/13_每日与每周奖励进度.jpg",
+        "size": [
+          1080,
+          374
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "ee6bcd977760cffe74af9dfd368db1c75cb1ec4ab33d704d09dab35f9f450024",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "07_Mob_Control/01_手机界面/03_每日与每周奖励进度.jpg",
+            "metadata": {
+              "game": "07_Mob_Control",
+              "label": "每日与每周奖励进度",
+              "type": "签到",
+              "url": "https://i.redd.it/6celp6l0ncub1.jpg",
+              "source": "https://www.reddit.com/r/mobcontrolgame/comments/178d4aw/",
+              "note": "2023年玩家截图，具体手机型号未披露",
+              "id": "ops_39",
+              "category": "01_手机界面",
+              "path": "07_Mob_Control/01_手机界面/03_每日与每周奖励进度.jpg",
+              "width": 1080,
+              "height": 374,
+              "sha256": "01a0c774822458617be8e747c5bb5e349428536077f270296842a512f83981c4"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "官方2023排名与限时活动拼图",
+        "kind": "参考拼图",
+        "nature": "补充参考／拼图或局部",
+        "note": "来源为真实游戏界面整理图，非单张原生手机截图；单独标注",
+        "source_url": "https://www.linkedin.com/pulse/mob-control-2023-new-features-voodoo-io",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "07_Mob_Control/03_补充参考/14_官方2023排名与限时活动拼图.png",
+        "size": [
+          800,
+          450
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "20785a1fc79aa6159f821b6a9dec258fac6666408035e6ab1dc8c87de07f7cba",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "07_Mob_Control/03_补充参考_非完整手机截图/04_官方2023排名与限时活动拼图.png",
+            "metadata": {
+              "game": "07_Mob_Control",
+              "label": "官方2023排名与限时活动拼图",
+              "type": "参考拼图",
+              "url": "https://media.licdn.com/dms/image/v2/D4E12AQF2sfYwi4vIdA/article-inline_image-shrink_1000_1488/article-inline_image-shrink_1000_1488/0/1695198424310?e=2147483647&t=EaBpUmhXFURNpmBPFD7Uh-2qY3QOPvoLjyiEIElGaOU&v=beta",
+              "source": "https://www.linkedin.com/pulse/mob-control-2023-new-features-voodoo-io",
+              "note": "来源为真实游戏界面整理图，非单张原生手机截图；单独标注",
+              "id": "ops_027",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "07_Mob_Control/03_补充参考_非完整手机截图/04_官方2023排名与限时活动拼图.png",
+              "width": 800,
+              "height": 450,
+              "sha256": "c35ba6ff103570f7322afba9b1bb37c3c0d465f0c2222b03f93ba5b1ad865a31"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "连胜奖励机制拼图",
+        "kind": "参考拼图",
+        "nature": "补充参考／拼图或局部",
+        "note": "来源为真实游戏界面整理图，非单张原生手机截图；单独标注",
+        "source_url": "https://www.linkedin.com/pulse/how-win-game-bunt-home-run-mob-control-analysis-sungsu-kim-vosbc",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "07_Mob_Control/03_补充参考/15_连胜奖励机制拼图.png",
+        "size": [
+          736,
+          400
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "6d0f1742a7db2b4d7316c2d74a738bda32b38c6232f37dc24ab221cf2cc88b5c",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "07_Mob_Control/03_补充参考_非完整手机截图/05_连胜奖励机制拼图.png",
+            "metadata": {
+              "game": "07_Mob_Control",
+              "label": "连胜奖励机制拼图",
+              "type": "参考拼图",
+              "url": "https://media.licdn.com/dms/image/v2/D5612AQFs3qfPFnzyzg/article-inline_image-shrink_1000_1488/B56ZbTbtH3H0AU-/0/1747303978650?e=2147483647&t=fcieGEwEQZj-x419ZHdozksoWpsXn8_53zRpOf0Vj-8&v=beta",
+              "source": "https://www.linkedin.com/pulse/how-win-game-bunt-home-run-mob-control-analysis-sungsu-kim-vosbc",
+              "note": "来源为真实游戏界面整理图，非单张原生手机截图；单独标注",
+              "id": "ops_028",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "07_Mob_Control/03_补充参考_非完整手机截图/05_连胜奖励机制拼图.png",
+              "width": 736,
+              "height": 400,
+              "sha256": "6d7147a75721a105fdb2cfac2179efd3642f9eff792227535a0d7965496ccadd"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "活动中心与活动教学拼图",
+        "kind": "参考拼图",
+        "nature": "补充参考／拼图或局部",
+        "note": "来源为真实游戏界面整理图，非单张原生手机截图；单独标注",
+        "source_url": "https://www.linkedin.com/pulse/how-win-game-bunt-home-run-mob-control-analysis-sungsu-kim-vosbc",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "07_Mob_Control/03_补充参考/16_活动中心与活动教学拼图.png",
+        "size": [
+          736,
+          400
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "9c0068ec2b70a026c957e6baaeb475885a28c7cf3f5a0807262ca0393972e4ad",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "07_Mob_Control/03_补充参考_非完整手机截图/06_活动中心与活动教学拼图.png",
+            "metadata": {
+              "game": "07_Mob_Control",
+              "label": "活动中心与活动教学拼图",
+              "type": "参考拼图",
+              "url": "https://media.licdn.com/dms/image/v2/D5612AQHQZ7zSdAH0dQ/article-inline_image-shrink_1000_1488/B56ZbTa5mHH4AQ-/0/1747303767488?e=2147483647&t=H_vkQdhlMNt9TJ2hwKC6DX4J9WQpwh1iLsKuwhrvkOM&v=beta",
+              "source": "https://www.linkedin.com/pulse/how-win-game-bunt-home-run-mob-control-analysis-sungsu-kim-vosbc",
+              "note": "来源为真实游戏界面整理图，非单张原生手机截图；单独标注",
+              "id": "ops_029",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "07_Mob_Control/03_补充参考_非完整手机截图/06_活动中心与活动教学拼图.png",
+              "width": 736,
+              "height": 400,
+              "sha256": "3f41e9e99348f0e33554209abd6eacd18eda57516c986f725939bd8ee9abb28d"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "Piggy_Race排行与奖励份额",
+        "kind": "限时活动",
+        "nature": "补充参考／拼图或局部",
+        "note": "玩家手机相册中的二次截图，保留了系统相册工具栏。可看活动奖励排布，不是干净游戏原图。",
+        "source_url": "https://www.reddit.com/r/mobcontrolgame/comments/1he5ln1/",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "07_Mob_Control/03_补充参考/17_Piggy_Race排行与奖励份额.jpg",
+        "size": [
+          1440,
+          3088
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "c7b93aa1c9115740db9d2b73ffaedb8ae6b7e5a5986755dc1c9bd8628f71b983",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "07_Mob_Control/03_补充参考_非完整手机截图/07_Piggy_Race排行与奖励份额.jpg",
+            "metadata": {
+              "game": "07_Mob_Control",
+              "label": "Piggy_Race排行与奖励份额",
+              "type": "限时活动",
+              "url": "https://i.redd.it/t2vyoftm4u6e1.jpeg",
+              "source": "https://www.reddit.com/r/mobcontrolgame/comments/1he5ln1/",
+              "note": "玩家手机相册中的二次截图，保留了系统相册工具栏。可看活动奖励排布，不是干净游戏原图。",
+              "id": "ops_33",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "07_Mob_Control/03_补充参考_非完整手机截图/07_Piggy_Race排行与奖励份额.jpg",
+              "width": 1440,
+              "height": 3088,
+              "sha256": "8c21c74477816f61c3af34bb11a6237c0219fe27e6d907ee3b20dfcfed12f1a7"
+            }
+          }
+        ]
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "Flash_Challenge_限时挑战奖励进度",
+        "kind": "限时 | 任务 | 奖励",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏限时挑战结算，里程碑奖励有已领取勾选，顶部显示 Challenge Ended；不是仍可参与的活动。；录屏发布 2026-09-10，时间点 05:00。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=EToBG78G4CE&t=300s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "07_Mob_Control/05_本轮新增_签到任务抽奖领奖/18_Flash_Challenge_限时挑战奖励进度.png",
+        "size": [
+          886,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "b3f51bddfeb6491efd02aa12d4fe918af48f2fe2f5c57edfc304530b8e087201",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/EToBG78G4CE_300.png",
+            "metadata": {
+              "video_id": "EToBG78G4CE",
+              "video_title": "Mob Control Space Race: 12K Fuel, Loadouts & 2-Day Targets | September 2026 Update",
+              "uploader": "GamingDads",
+              "upload_date": "2026-09-10",
+              "timestamp": "05:00",
+              "seconds": 300,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "07_Mob_Control/04_原始录屏帧/18_Flash_Challenge_限时挑战奖励进度.png",
+        "is_new": true
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "战斗奖励结算_倍率转盘入口",
+        "kind": "奖励 | 抽奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏奖励结算，列出砖块、金币、星星和 Free Multiply 倍率操作；属于结算倍率机制，不是独立奖池抽奖。；录屏发布 2026-09-10，时间点 08:20。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=EToBG78G4CE&t=500s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "07_Mob_Control/05_本轮新增_签到任务抽奖领奖/19_战斗奖励结算_倍率转盘入口.png",
+        "size": [
+          886,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "d06b86451293e403e83509f13bed3ef19dbc13164df77ccf9cdaa3d10e3bc6c5",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/EToBG78G4CE_500.png",
+            "metadata": {
+              "video_id": "EToBG78G4CE",
+              "video_title": "Mob Control Space Race: 12K Fuel, Loadouts & 2-Day Targets | September 2026 Update",
+              "uploader": "GamingDads",
+              "upload_date": "2026-09-10",
+              "timestamp": "08:20",
+              "seconds": 500,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "07_Mob_Control/04_原始录屏帧/19_战斗奖励结算_倍率转盘入口.png",
+        "is_new": true
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "Space_Race_火箭竞速活动进度",
+        "kind": "限时 | 任务",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏太空竞速进度与火箭跑道，用于活动进度参考。；录屏发布 2026-09-10，时间点 11:20。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=EToBG78G4CE&t=680s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "07_Mob_Control/05_本轮新增_签到任务抽奖领奖/20_Space_Race_火箭竞速活动进度.png",
+        "size": [
+          886,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "bc26283ffbcac3ab71c8f295b1541f718cccf611cacf00b9340d38d882dcd3c4",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/EToBG78G4CE_680.png",
+            "metadata": {
+              "video_id": "EToBG78G4CE",
+              "video_title": "Mob Control Space Race: 12K Fuel, Loadouts & 2-Day Targets | September 2026 Update",
+              "uploader": "GamingDads",
+              "upload_date": "2026-09-10",
+              "timestamp": "11:20",
+              "seconds": 680,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "07_Mob_Control/04_原始录屏帧/20_Space_Race_火箭竞速活动进度.png",
+        "is_new": true
+      },
+      {
+        "game": "07_Mob_Control",
+        "game_name": "Mob Control",
+        "title": "Space_Race_排名与奖励分配",
+        "kind": "限时 | 奖励",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏排行榜，包含 Share 和 Reward 奖励分配列；与原包 Piggy Race 属于不同活动。；录屏发布 2026-09-10，时间点 11:40。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=EToBG78G4CE&t=700s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "07_Mob_Control/05_本轮新增_签到任务抽奖领奖/21_Space_Race_排名与奖励分配.png",
+        "size": [
+          886,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "b058d54797bb6cf5acc72f2f6adb4afb35f21467356134e31decb9de8d70a145",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/EToBG78G4CE_700.png",
+            "metadata": {
+              "video_id": "EToBG78G4CE",
+              "video_title": "Mob Control Space Race: 12K Fuel, Loadouts & 2-Day Targets | September 2026 Update",
+              "uploader": "GamingDads",
+              "upload_date": "2026-09-10",
+              "timestamp": "11:40",
+              "seconds": 700,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "07_Mob_Control/04_原始录屏帧/21_Space_Race_排名与奖励分配.png",
+        "is_new": true
+      },
+      {
+        "game": "08_Zombie_Tsunami",
+        "game_name": "Zombie Tsunami",
+        "title": "阶段任务清单_历史2014",
+        "kind": "任务",
+        "nature": "原交付标注：手机界面",
+        "note": "2014年手机游戏攻略中的阶段任务截图，葡萄牙语历史界面。",
+        "source_url": "https://www.techtudo.com.br/noticias/2014/01/zombie-tsunami-confira-dicas-para-quebrar-recordes.ghtml",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "08_Zombie_Tsunami/02_运营活动界面/01_阶段任务清单_历史2014.jpg",
+        "size": [
+          984,
+          555
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "7076ba0d2e099271a08c1aef0498b991b585b593a8caab2fccd384bebacb49e8",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "08_Zombie_Tsunami/01_手机界面/01_阶段任务清单_历史2014.jpg",
+            "metadata": {
+              "game": "08_Zombie_Tsunami",
+              "label": "阶段任务清单_历史2014",
+              "type": "任务",
+              "url": "https://s2-techtudo.glbimg.com/kaNVSMt2Th6V9GE5Gz3x6jMmGqY%3D/0x0%3A695x392/984x0/smart/filters%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2021/5/7/uPlaqjRgA2aO0KPDA4Fw/2014-01-13-jogo-traz-inumeras-missoes-secundarias.jpg",
+              "source": "https://www.techtudo.com.br/noticias/2014/01/zombie-tsunami-confira-dicas-para-quebrar-recordes.ghtml",
+              "note": "2014年手机游戏攻略中的阶段任务截图，葡萄牙语历史界面。",
+              "id": "ops_020",
+              "category": "01_手机界面",
+              "path": "08_Zombie_Tsunami/01_手机界面/01_阶段任务清单_历史2014.jpg",
+              "width": 984,
+              "height": 555,
+              "sha256": "cfda8cb901558150965539d7432975e3034f865327c0f22900a76056024777ed"
+            }
+          }
+        ]
+      },
+      {
+        "game": "08_Zombie_Tsunami",
+        "game_name": "Zombie Tsunami",
+        "title": "任务进度_Android历史界面",
+        "kind": "任务",
+        "nature": "补充参考／拼图或局部",
+        "note": "来源明确为Android截图，但1200×750画幅无法确认手机或平板，列为补充。",
+        "source_url": "https://www.mobygames.com/game/75601/zombie-tsunami/screenshots/android/811214/",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "08_Zombie_Tsunami/03_补充参考/02_任务进度_Android历史界面.jpg",
+        "size": [
+          1200,
+          750
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "3d02a5fe4fb12e5793e42ae2c6d3543f471f7288cadfbe76651dabe88d421610",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "08_Zombie_Tsunami/03_补充参考_非完整手机截图/02_任务进度_Android历史界面.jpg",
+            "metadata": {
+              "game": "08_Zombie_Tsunami",
+              "label": "任务进度_Android历史界面",
+              "type": "任务",
+              "url": "https://cdn.mobygames.com/screenshots/2790561-zombie-tsunami-android-mission-progress.jpg",
+              "source": "https://www.mobygames.com/game/75601/zombie-tsunami/screenshots/android/811214/",
+              "note": "来源明确为Android截图，但1200×750画幅无法确认手机或平板，列为补充。",
+              "id": "ops_021",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "08_Zombie_Tsunami/03_补充参考_非完整手机截图/02_任务进度_Android历史界面.jpg",
+              "width": 1200,
+              "height": 750,
+              "sha256": "f0cdf59fdd9df2604d6953368408e454ab96e897ecba5f4df8f04358d0bde74f"
+            }
+          }
+        ]
+      },
+      {
+        "game": "08_Zombie_Tsunami",
+        "game_name": "Zombie Tsunami",
+        "title": "暂停页任务进度_历史2017",
+        "kind": "任务",
+        "nature": "补充参考／拼图或局部",
+        "note": "2017年手机攻略图，带手机外框，保留原始排版。",
+        "source_url": "https://www.techtudo.com.br/dicas-e-tutoriais/2017/07/dicas-de-como-passar-as-missoes-em-zombie-tsunami.ghtml",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "08_Zombie_Tsunami/03_补充参考/03_暂停页任务进度_历史2017.jpg",
+        "size": [
+          984,
+          554
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "2de75a51c2ec9d90a0dc7ada77bdc17415946d2b180cd62465385f99147f5a68",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "08_Zombie_Tsunami/03_补充参考_非完整手机截图/03_暂停页任务进度_历史2017.jpg",
+            "metadata": {
+              "game": "08_Zombie_Tsunami",
+              "label": "暂停页任务进度_历史2017",
+              "type": "任务",
+              "url": "https://s2-techtudo.glbimg.com/gXqSrWBtlnKERKSO6hs1JPEL1SM%3D/0x0%3A695x391/984x0/smart/filters%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2017/V/N/5YKQoYRmSWlLyRaiBWSA/captura-de-tela-2017-07-24-as-11.51.42.png",
+              "source": "https://www.techtudo.com.br/dicas-e-tutoriais/2017/07/dicas-de-como-passar-as-missoes-em-zombie-tsunami.ghtml",
+              "note": "2017年手机攻略图，带手机外框，保留原始排版。",
+              "id": "ops_022",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "08_Zombie_Tsunami/03_补充参考_非完整手机截图/03_暂停页任务进度_历史2017.jpg",
+              "width": 984,
+              "height": 554,
+              "sha256": "63ba5ae20d462c695b9cc2ba6117214741e968e87a1c5af6c8db9fe71ad6ff77"
+            }
+          }
+        ]
+      },
+      {
+        "game": "08_Zombie_Tsunami",
+        "game_name": "Zombie Tsunami",
+        "title": "刮刮卡抽奖_历史2017",
+        "kind": "抽奖",
+        "nature": "补充参考／拼图或局部",
+        "note": "2017年手机攻略中的刮刮卡抽奖界面，带手机外框，保留原始排版。",
+        "source_url": "https://www.techtudo.com.br/dicas-e-tutoriais/2017/07/dicas-de-como-passar-as-missoes-em-zombie-tsunami.ghtml",
+        "group": "03_补充参考",
+        "origin_set": "Mexico_Game_LiveOps_2026-11-26",
+        "file": "08_Zombie_Tsunami/03_补充参考/04_刮刮卡抽奖_历史2017.png",
+        "size": [
+          984,
+          554
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "3fb5e9dcf324811e798a5c3e92a89a6ca8362bd7809f02e56f6a1aff29fce176",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Game_LiveOps_2026-11-26",
+            "input_file": "08_Zombie_Tsunami/03_补充参考_非完整手机截图/04_刮刮卡抽奖_历史2017.png",
+            "metadata": {
+              "game": "08_Zombie_Tsunami",
+              "label": "刮刮卡抽奖_历史2017",
+              "type": "抽奖",
+              "url": "https://s2-techtudo.glbimg.com/v77jY_A-QCL448blbBQpgJDPEkg%3D/0x0%3A695x391/984x0/smart/filters%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2017/c/W/jQL9kCTrS4I03VBRMphg/raspa.png",
+              "source": "https://www.techtudo.com.br/dicas-e-tutoriais/2017/07/dicas-de-como-passar-as-missoes-em-zombie-tsunami.ghtml",
+              "note": "2017年手机攻略中的刮刮卡抽奖界面，带手机外框，保留原始排版。",
+              "id": "ops_023",
+              "category": "03_补充参考_非完整手机截图",
+              "path": "08_Zombie_Tsunami/03_补充参考_非完整手机截图/04_刮刮卡抽奖_历史2017.png",
+              "width": 984,
+              "height": 554,
+              "sha256": "9a6ed11166f291f7fe689f85a59eb928fd69939b519bfbf56ae937e4464014b8"
+            }
+          }
+        ]
+      },
+      {
+        "game": "08_Zombie_Tsunami",
+        "game_name": "Zombie Tsunami",
+        "title": "彩票入口_金币兑换刮刮卡",
+        "kind": "抽奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "2025发布的横屏手机游戏录屏，商店 Lottery ticket 显示1000金币和 Buy 按钮。；录屏发布 2025-06-03，时间点 00:10。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=ku77YgxhtJY&t=10s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "08_Zombie_Tsunami/05_本轮新增_签到任务抽奖领奖/05_彩票入口_金币兑换刮刮卡.png",
+        "size": [
+          1280,
+          562
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "14bdc00e0486068d577bae4b9ec2583394e127818106078b531463308f356c90",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/ku77YgxhtJY_10.png",
+            "metadata": {
+              "video_id": "ku77YgxhtJY",
+              "video_title": "Scratching amazing lottery ticket to win wonderful prizes!🎈🔮#zombietsunami #games #gaming #gameplay",
+              "uploader": "Styling name ",
+              "upload_date": "2025-06-03",
+              "timestamp": "00:10",
+              "seconds": 10,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "08_Zombie_Tsunami/04_原始录屏帧/05_彩票入口_金币兑换刮刮卡.png",
+        "is_new": true
+      },
+      {
+        "game": "08_Zombie_Tsunami",
+        "game_name": "Zombie Tsunami",
+        "title": "刮刮卡_待刮奖面与已揭晓奖项",
+        "kind": "抽奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "左右两个奖区，一侧仍显示 Scratch Here；保留原视频宽画幅。与旧包2017截图不同来源和状态。；录屏发布 2025-06-03，时间点 02:50。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=ku77YgxhtJY&t=170s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "08_Zombie_Tsunami/05_本轮新增_签到任务抽奖领奖/06_刮刮卡_待刮奖面与已揭晓奖项.png",
+        "size": [
+          1280,
+          562
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "569f18451b771a12039746850621c1399ac763cb85b04b130d3104ae10d9f2d8",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/ku77YgxhtJY_170.png",
+            "metadata": {
+              "video_id": "ku77YgxhtJY",
+              "video_title": "Scratching amazing lottery ticket to win wonderful prizes!🎈🔮#zombietsunami #games #gaming #gameplay",
+              "uploader": "Styling name ",
+              "upload_date": "2025-06-03",
+              "timestamp": "02:50",
+              "seconds": 170,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "08_Zombie_Tsunami/04_原始录屏帧/06_刮刮卡_待刮奖面与已揭晓奖项.png",
+        "is_new": true
+      },
+      {
+        "game": "08_Zombie_Tsunami",
+        "game_name": "Zombie Tsunami",
+        "title": "刮奖结果_双倍金币与200金币",
+        "kind": "抽奖 | 奖励 | 领奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "开奖完成状态，显示两项奖品、Ok 确认和 New ticket 入口。；录屏发布 2025-06-03，时间点 00:30。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=ku77YgxhtJY&t=30s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "08_Zombie_Tsunami/05_本轮新增_签到任务抽奖领奖/07_刮奖结果_双倍金币与200金币.png",
+        "size": [
+          1280,
+          562
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "4d4142777efa4f6a558d529263193ddb94e64ee6da8ed00a64568862a7b26ab6",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/ku77YgxhtJY_30.png",
+            "metadata": {
+              "video_id": "ku77YgxhtJY",
+              "video_title": "Scratching amazing lottery ticket to win wonderful prizes!🎈🔮#zombietsunami #games #gaming #gameplay",
+              "uploader": "Styling name ",
+              "upload_date": "2025-06-03",
+              "timestamp": "00:30",
+              "seconds": 30,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "08_Zombie_Tsunami/04_原始录屏帧/07_刮奖结果_双倍金币与200金币.png",
+        "is_new": true
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "墨西哥赛季首页",
+        "kind": "首页",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "可操作游戏首页，含任务、活动、商店入口；源分辨率320×640。；视频时间点 19:18；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=s2FRfg6sqTA&t=1158s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/01_墨西哥赛季首页.png",
+        "size": [
+          320,
+          640
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "fa5e34bca8c5b7700bc86f96f339c3b6f63b167803124e9f0be11d958da990dd",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/01_墨西哥赛季首页.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/01_墨西哥赛季首页.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/01_墨西哥赛季首页.png",
+              "title": "墨西哥赛季首页",
+              "kind": "首页",
+              "note": "可操作游戏首页，含任务、活动、商店入口；源分辨率320×640。",
+              "orientation": "竖屏",
+              "size": [
+                320,
+                640
+              ],
+              "source_url": "https://www.youtube.com/watch?v=s2FRfg6sqTA&t=1158s",
+              "video_id": "s2FRfg6sqTA",
+              "timestamp": "19:18",
+              "seconds": 1158.0,
+              "crop_xyxy": null,
+              "sha256_original": "f0e16c1dbf7ce27b7b0e1dbe31ce1696bbcc7cd215e7a9f05a85e853f4aae2d1"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/01_墨西哥赛季首页.png"
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "Trick_or_Treat挑战目标与奖励",
+        "kind": "任务｜奖励进度",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "限时挑战第1阶段，积分目标、奖励与 Start Stage 按钮。；视频时间点 19:35；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=s2FRfg6sqTA&t=1175s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/02_Trick_or_Treat挑战目标与奖励.png",
+        "size": [
+          320,
+          640
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "9e71dfd06b6796961402181fbb5df9a95b7ae25a5ebd5f096768370b208a0c2b",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/02_Trick_or_Treat挑战目标与奖励.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/02_Trick_or_Treat挑战目标与奖励.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/02_Trick_or_Treat挑战目标与奖励.png",
+              "title": "Trick_or_Treat挑战目标与奖励",
+              "kind": "任务｜奖励进度",
+              "note": "限时挑战第1阶段，积分目标、奖励与 Start Stage 按钮。",
+              "orientation": "竖屏",
+              "size": [
+                320,
+                640
+              ],
+              "source_url": "https://www.youtube.com/watch?v=s2FRfg6sqTA&t=1175s",
+              "video_id": "s2FRfg6sqTA",
+              "timestamp": "19:35",
+              "seconds": 1175.0,
+              "crop_xyxy": null,
+              "sha256_original": "3b7bcae49a57cfe2bef6cd7934c025379b3ed032c5f8d77168871b23ea923a93"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/02_Trick_or_Treat挑战目标与奖励.png"
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "糖骷髅代币与赛季奖励阶梯",
+        "kind": "任务｜领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "Mexico Halloween Season Hunt，阶梯奖励和 CLAIM 按钮。；视频时间点 00:20；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=20s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/03_糖骷髅代币与赛季奖励阶梯.png",
+        "size": [
+          498,
+          1080
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "c60646380757e52aa239c304709f17b3cf05417d89a5e287d40cd5c315796250",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/03_糖骷髅代币与赛季奖励阶梯.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/03_糖骷髅代币与赛季奖励阶梯.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/03_糖骷髅代币与赛季奖励阶梯.png",
+              "title": "糖骷髅代币与赛季奖励阶梯",
+              "kind": "任务｜领奖",
+              "note": "Mexico Halloween Season Hunt，阶梯奖励和 CLAIM 按钮。",
+              "orientation": "竖屏",
+              "size": [
+                498,
+                1080
+              ],
+              "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=20s",
+              "video_id": "QdhhvRLKmzw",
+              "timestamp": "00:20",
+              "seconds": 20.0,
+              "crop_xyxy": [
+                711,
+                0,
+                1209,
+                1080
+              ],
+              "sha256_original": "20d30ade969cf15ec96f831f17aa29e77354538667aa5010808212a312636629"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/03_糖骷髅代币与赛季奖励阶梯.png"
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "赛季终点与额外奖励",
+        "kind": "奖励进度",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "29、30级与 Bonus Rewards 区域；是奖励轨道末端状态。；视频时间点 00:35；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=35s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/04_赛季终点与额外奖励.png",
+        "size": [
+          498,
+          1080
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "427feb01818c152b3ed0e2afa880a8d0279309c6c58ce11f5f6d8e7c18c4a262",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/04_赛季终点与额外奖励.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/04_赛季终点与额外奖励.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/04_赛季终点与额外奖励.png",
+              "title": "赛季终点与额外奖励",
+              "kind": "奖励进度",
+              "note": "29、30级与 Bonus Rewards 区域；是奖励轨道末端状态。",
+              "orientation": "竖屏",
+              "size": [
+                498,
+                1080
+              ],
+              "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=35s",
+              "video_id": "QdhhvRLKmzw",
+              "timestamp": "00:35",
+              "seconds": 35.0,
+              "crop_xyxy": [
+                711,
+                0,
+                1209,
+                1080
+              ],
+              "sha256_original": "f1aabdb93a8403fe809644810f059b894a9c0a05ede7c091165418fe1ff65d21"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/04_赛季终点与额外奖励.png"
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "赛季奖励宝箱开启",
+        "kind": "开箱",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "领奖过程中的神秘箱开启动画，保留手机UI。；视频时间点 00:23；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=23s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/05_赛季奖励宝箱开启.png",
+        "size": [
+          498,
+          1080
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "a849d7fe961b27872ccc5623df8443a9e2563db49b1bac0ddf4182193d2d20ed",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/05_赛季奖励宝箱开启.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/05_赛季奖励宝箱开启.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/05_赛季奖励宝箱开启.png",
+              "title": "赛季奖励宝箱开启",
+              "kind": "开箱",
+              "note": "领奖过程中的神秘箱开启动画，保留手机UI。",
+              "orientation": "竖屏",
+              "size": [
+                498,
+                1080
+              ],
+              "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=23s",
+              "video_id": "QdhhvRLKmzw",
+              "timestamp": "00:23",
+              "seconds": 23.0,
+              "crop_xyxy": [
+                711,
+                0,
+                1209,
+                1080
+              ],
+              "sha256_original": "89aa7717e1c5e7854206f440abba8560545924dff419bc96164d9c90423749ce"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/05_赛季奖励宝箱开启.png"
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "宝箱钥匙奖励结果",
+        "kind": "领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "开箱后的5把钥匙结果状态，和宝箱开启属于同一领取链路。；视频时间点 00:30；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=30s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/06_宝箱钥匙奖励结果.png",
+        "size": [
+          498,
+          1080
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "d9d9b212a4803a82d8d25d3d4940a0e48b1ca12647f685de48e242418791329b",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/06_宝箱钥匙奖励结果.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/06_宝箱钥匙奖励结果.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/06_宝箱钥匙奖励结果.png",
+              "title": "宝箱钥匙奖励结果",
+              "kind": "领奖",
+              "note": "开箱后的5把钥匙结果状态，和宝箱开启属于同一领取链路。",
+              "orientation": "竖屏",
+              "size": [
+                498,
+                1080
+              ],
+              "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=30s",
+              "video_id": "QdhhvRLKmzw",
+              "timestamp": "00:30",
+              "seconds": 30.0,
+              "crop_xyxy": [
+                711,
+                0,
+                1209,
+                1080
+              ],
+              "sha256_original": "40b28b5bfb97e7ce4af17f862fbef86389b6acca21d2d29f984509824fc0263b"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/06_宝箱钥匙奖励结果.png"
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "Mateo亡灵节服装领取成功",
+        "kind": "领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "You got Mateo Santo Campo Outfit，糖骷髅脸绘及完整确认提示。；视频时间点 00:38；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=38s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/07_Mateo亡灵节服装领取成功.png",
+        "size": [
+          498,
+          1080
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "302c28bea416b9e315d8b66e70aa455eef6b89dc53b69645930c2d65a86d328f",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/07_Mateo亡灵节服装领取成功.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/07_Mateo亡灵节服装领取成功.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/07_Mateo亡灵节服装领取成功.png",
+              "title": "Mateo亡灵节服装领取成功",
+              "kind": "领奖",
+              "note": "You got Mateo Santo Campo Outfit，糖骷髅脸绘及完整确认提示。",
+              "orientation": "竖屏",
+              "size": [
+                498,
+                1080
+              ],
+              "source_url": "https://www.youtube.com/watch?v=QdhhvRLKmzw&t=38s",
+              "video_id": "QdhhvRLKmzw",
+              "timestamp": "00:38",
+              "seconds": 38.0,
+              "crop_xyxy": [
+                711,
+                0,
+                1209,
+                1080
+              ],
+              "sha256_original": "0e5ff14bf976351effc6b86bc0c0a8631df5b4c6b474f7f1c7fa62e6ce0d4d82"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/07_Mateo亡灵节服装领取成功.png"
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "墨西哥主题实际玩法",
+        "kind": "玩法",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "墨西哥主题轨道中的跑酷画面，保留计分与操作UI。；视频时间点 04:00；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=s2FRfg6sqTA&t=240s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/02_运营活动界面/08_墨西哥主题实际玩法.png",
+        "size": [
+          320,
+          640
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "e83fda18f2123b571a1813e2f252489174c26ee1a705bdde470cc0cc39f715e0",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/08_墨西哥主题实际玩法.png",
+            "metadata": {
+              "case": "Subway Surfers · 墨西哥赛季 2025",
+              "folder": "02_Subway_Surfers_Mexico_Halloween_2025",
+              "file": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/手机UI/08_墨西哥主题实际玩法.png",
+              "original": "App内活动参考_未确认H5/02_Subway_Surfers_Mexico_Halloween_2025/原始视频帧/08_墨西哥主题实际玩法.png",
+              "title": "墨西哥主题实际玩法",
+              "kind": "玩法",
+              "note": "墨西哥主题轨道中的跑酷画面，保留计分与操作UI。",
+              "orientation": "竖屏",
+              "size": [
+                320,
+                640
+              ],
+              "source_url": "https://www.youtube.com/watch?v=s2FRfg6sqTA&t=240s",
+              "video_id": "s2FRfg6sqTA",
+              "timestamp": "04:00",
+              "seconds": 240.0,
+              "crop_xyxy": null,
+              "sha256_original": "fda52d03b3386b4a1301a1c82e5eebe6a8f640992af26e8e2ddf588161423566"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/08_墨西哥主题实际玩法.png"
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "巴黎2026_Daily_Login签到日历",
+        "kind": "签到",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "2026巴黎主题的完整竖屏签到日历；作为同游戏机制补充，非墨西哥主题。保留作者的画面光效。；录屏发布 2026-07-24，时间点 00:05。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=XxQQJZO3Rik&t=5s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/05_本轮新增_签到任务抽奖领奖/09_巴黎2026_Daily_Login签到日历.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "dd38d86c046ebbce7fd24378da034b0468677e9110ea17f951e98ec19f86770d",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/XxQQJZO3Rik_5.png",
+            "metadata": {
+              "video_id": "XxQQJZO3Rik",
+              "video_title": "Subway Surfers x Paris | Claiming New Board | Parasol | Daily login Rewards | Collection | #edit",
+              "uploader": "Always on Top Surfer",
+              "upload_date": "2026-07-24",
+              "timestamp": "00:05",
+              "seconds": 5,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/09_巴黎2026_Daily_Login签到日历.png",
+        "is_new": true
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "巴黎2026_签到领取5枚赛季代币",
+        "kind": "签到 | 奖励 | 领奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏签到奖励展示，5x Season Tokens；巴黎主题，非墨西哥主题。；录屏发布 2026-07-24，时间点 00:09。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=XxQQJZO3Rik&t=9s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/05_本轮新增_签到任务抽奖领奖/10_巴黎2026_签到领取5枚赛季代币.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "2e6bff0d6ae38e61d2963fc28864bcae4c28dafb3cdbf940c5cf14203062bc4a",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/XxQQJZO3Rik_9.png",
+            "metadata": {
+              "video_id": "XxQQJZO3Rik",
+              "video_title": "Subway Surfers x Paris | Claiming New Board | Parasol | Daily login Rewards | Collection | #edit",
+              "uploader": "Always on Top Surfer",
+              "upload_date": "2026-07-24",
+              "timestamp": "00:09",
+              "seconds": 9,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/10_巴黎2026_签到领取5枚赛季代币.png",
+        "is_new": true
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "巴黎2026_签到日历已领取状态",
+        "kind": "签到 | 领奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "日历标记 Claimed，并显示滑板奖励领取反馈；与签到前为同页不同状态。；录屏发布 2026-07-24，时间点 00:11。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=XxQQJZO3Rik&t=11s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/05_本轮新增_签到任务抽奖领奖/11_巴黎2026_签到日历已领取状态.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "aa9483724f381762e79e63a11f96e56b2b37736a682f5d930752fa185864a3c1",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/XxQQJZO3Rik_11.png",
+            "metadata": {
+              "video_id": "XxQQJZO3Rik",
+              "video_title": "Subway Surfers x Paris | Claiming New Board | Parasol | Daily login Rewards | Collection | #edit",
+              "uploader": "Always on Top Surfer",
+              "upload_date": "2026-07-24",
+              "timestamp": "00:11",
+              "seconds": 11,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/11_巴黎2026_签到日历已领取状态.png",
+        "is_new": true
+      },
+      {
+        "game": "11_Subway_Surfers_Mexico_Halloween_2025",
+        "game_name": "Subway Surfers · 墨西哥赛季 2025",
+        "title": "巴黎2026_Parasol滑板解锁领奖",
+        "kind": "奖励 | 领奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "紫金放射背景的完整竖屏滑板解锁页，显示 Select 和 Tap to continue。；录屏发布 2026-07-24，时间点 00:15。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=XxQQJZO3Rik&t=15s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "11_Subway_Surfers_Mexico_Halloween_2025/05_本轮新增_签到任务抽奖领奖/12_巴黎2026_Parasol滑板解锁领奖.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "105e6d9c886db0fe7c297ed04b61aba94fcdddbf4ad4d20bbec50d4a65492d61",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/XxQQJZO3Rik_15.png",
+            "metadata": {
+              "video_id": "XxQQJZO3Rik",
+              "video_title": "Subway Surfers x Paris | Claiming New Board | Parasol | Daily login Rewards | Collection | #edit",
+              "uploader": "Always on Top Surfer",
+              "upload_date": "2026-07-24",
+              "timestamp": "00:15",
+              "seconds": 15,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "11_Subway_Surfers_Mexico_Halloween_2025/04_原始录屏帧/12_巴黎2026_Parasol滑板解锁领奖.png",
+        "is_new": true
+      },
+      {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "活动版本首页",
+        "kind": "首页",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "实际游戏主界面，含 Temple Pass 和任务入口；原有 InShot 水印保留。；视频时间点 00:38；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=38s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/02_运营活动界面/01_活动版本首页.png",
+        "size": [
+          574,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "bb633b20e35eaf891cbae19d4d9e344ff7745a5b143f28c07ea54628b90d64a1",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/01_活动版本首页.png",
+            "metadata": {
+              "case": "Temple Run 2 · Dance of the Dead 2026",
+              "folder": "03_Temple_Run2_Dance_of_the_Dead_2026",
+              "file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/01_活动版本首页.png",
+              "original": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/原始视频帧/01_活动版本首页.png",
+              "title": "活动版本首页",
+              "kind": "首页",
+              "note": "实际游戏主界面，含 Temple Pass 和任务入口；原有 InShot 水印保留。",
+              "orientation": "竖屏",
+              "size": [
+                574,
+                1280
+              ],
+              "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=38s",
+              "video_id": "SZU9Vu09h_I",
+              "timestamp": "00:38",
+              "seconds": 38.0,
+              "crop_xyxy": null,
+              "sha256_original": "7870d3ef335022ce569139bf61dec3c04fc64b276a5d61a1ead27946dcf4b6f5"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/01_活动版本首页.png"
+      },
+      {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "每日图腾收集任务",
+        "kind": "任务",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "Daily Totems 0/5，显示重置时间、增益与宝石奖励；不是登录签到。；视频时间点 00:40；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=40s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/02_运营活动界面/02_每日图腾收集任务.png",
+        "size": [
+          574,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "e938d96e9a3a7d802b10791c0612da38cd152cc093f279a5efce8bd1732f3821",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/02_每日图腾收集任务.png",
+            "metadata": {
+              "case": "Temple Run 2 · Dance of the Dead 2026",
+              "folder": "03_Temple_Run2_Dance_of_the_Dead_2026",
+              "file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/02_每日图腾收集任务.png",
+              "original": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/原始视频帧/02_每日图腾收集任务.png",
+              "title": "每日图腾收集任务",
+              "kind": "任务",
+              "note": "Daily Totems 0/5，显示重置时间、增益与宝石奖励；不是登录签到。",
+              "orientation": "竖屏",
+              "size": [
+                574,
+                1280
+              ],
+              "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=40s",
+              "video_id": "SZU9Vu09h_I",
+              "timestamp": "00:40",
+              "seconds": 40.0,
+              "crop_xyxy": null,
+              "sha256_original": "65a3f9c1e342884daa15e86c334862bd0972014e40f657cb2a45fbb22ae34986"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/02_每日图腾收集任务.png"
+      },
+      {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "亡灵节通行证_进度与已领取",
+        "kind": "任务｜领奖状态",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "Dance of the Dead 活动页，收集金币进度60/100，6级奖励显示 CLAIMED。；视频时间点 00:44；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=44s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/02_运营活动界面/03_亡灵节通行证_进度与已领取.png",
+        "size": [
+          574,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "2481ca8ea0eb48d3b0dfb28923ca665c8aa78ee2b45ff66b341d7c96da65d87c",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/03_亡灵节通行证_进度与已领取.png",
+            "metadata": {
+              "case": "Temple Run 2 · Dance of the Dead 2026",
+              "folder": "03_Temple_Run2_Dance_of_the_Dead_2026",
+              "file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/03_亡灵节通行证_进度与已领取.png",
+              "original": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/原始视频帧/03_亡灵节通行证_进度与已领取.png",
+              "title": "亡灵节通行证_进度与已领取",
+              "kind": "任务｜领奖状态",
+              "note": "Dance of the Dead 活动页，收集金币进度60/100，6级奖励显示 CLAIMED。",
+              "orientation": "竖屏",
+              "size": [
+                574,
+                1280
+              ],
+              "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=44s",
+              "video_id": "SZU9Vu09h_I",
+              "timestamp": "00:44",
+              "seconds": 44.0,
+              "crop_xyxy": null,
+              "sha256_original": "37a8ed8b3b79df1a027327b57d5019a6fa10ad0d0234abe3444b7681e9e2bae5"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/03_亡灵节通行证_进度与已领取.png"
+      },
+      {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "通行证末端与角色奖励",
+        "kind": "奖励进度",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "47—50级奖励轨道和终点角色奖励；同一活动页的下段。；视频时间点 00:50；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=50s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/02_运营活动界面/04_通行证末端与角色奖励.png",
+        "size": [
+          574,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "9d4d5964fc178d708f755e0e8f27baa4fbba51b9a2eab828be782dd6c8862b55",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/04_通行证末端与角色奖励.png",
+            "metadata": {
+              "case": "Temple Run 2 · Dance of the Dead 2026",
+              "folder": "03_Temple_Run2_Dance_of_the_Dead_2026",
+              "file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/04_通行证末端与角色奖励.png",
+              "original": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/原始视频帧/04_通行证末端与角色奖励.png",
+              "title": "通行证末端与角色奖励",
+              "kind": "奖励进度",
+              "note": "47—50级奖励轨道和终点角色奖励；同一活动页的下段。",
+              "orientation": "竖屏",
+              "size": [
+                574,
+                1280
+              ],
+              "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=50s",
+              "video_id": "SZU9Vu09h_I",
+              "timestamp": "00:50",
+              "seconds": 50.0,
+              "crop_xyxy": null,
+              "sha256_original": "8a83cd072fdddd08da8248600ee1d3a9241ef0d05ddde40e99a22cf8dd9e702e"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/04_通行证末端与角色奖励.png"
+      },
+      {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "Rosa亡灵节角色奖励详情",
+        "kind": "奖励详情",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "游戏内角色页，显示 Rosa Rápida Reyes；不是海报。；视频时间点 00:58；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=58s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/02_运营活动界面/05_Rosa亡灵节角色奖励详情.png",
+        "size": [
+          574,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "9a6528ee3fb42e635146c6159b4b0da8d68163861bba1a0935b85c832158697c",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/05_Rosa亡灵节角色奖励详情.png",
+            "metadata": {
+              "case": "Temple Run 2 · Dance of the Dead 2026",
+              "folder": "03_Temple_Run2_Dance_of_the_Dead_2026",
+              "file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/05_Rosa亡灵节角色奖励详情.png",
+              "original": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/原始视频帧/05_Rosa亡灵节角色奖励详情.png",
+              "title": "Rosa亡灵节角色奖励详情",
+              "kind": "奖励详情",
+              "note": "游戏内角色页，显示 Rosa Rápida Reyes；不是海报。",
+              "orientation": "竖屏",
+              "size": [
+                574,
+                1280
+              ],
+              "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=58s",
+              "video_id": "SZU9Vu09h_I",
+              "timestamp": "00:58",
+              "seconds": 58.0,
+              "crop_xyxy": null,
+              "sha256_original": "f426a6abfc1bacfcc635b97b4bbdc3819f70376de820b15a1d855453d51437a1"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/05_Rosa亡灵节角色奖励详情.png"
+      },
+      {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "亡灵节主题地图实际玩法",
+        "kind": "玩法",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "Rosa 角色在节庆街道奔跑，保留金币、道具、暂停等UI。；视频时间点 04:30；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=270s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/02_运营活动界面/06_亡灵节主题地图实际玩法.png",
+        "size": [
+          574,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "86396d9d86ab88b44c7a9bce181280d1c21f14092e52ecb9fe840496ffd367d6",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/06_亡灵节主题地图实际玩法.png",
+            "metadata": {
+              "case": "Temple Run 2 · Dance of the Dead 2026",
+              "folder": "03_Temple_Run2_Dance_of_the_Dead_2026",
+              "file": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/手机UI/06_亡灵节主题地图实际玩法.png",
+              "original": "App内活动参考_未确认H5/03_Temple_Run2_Dance_of_the_Dead_2026/原始视频帧/06_亡灵节主题地图实际玩法.png",
+              "title": "亡灵节主题地图实际玩法",
+              "kind": "玩法",
+              "note": "Rosa 角色在节庆街道奔跑，保留金币、道具、暂停等UI。",
+              "orientation": "竖屏",
+              "size": [
+                574,
+                1280
+              ],
+              "source_url": "https://www.youtube.com/watch?v=SZU9Vu09h_I&t=270s",
+              "video_id": "SZU9Vu09h_I",
+              "timestamp": "04:30",
+              "seconds": 270.0,
+              "crop_xyxy": null,
+              "sha256_original": "c05dcaf491f94a7716f556090213923e895342a0413c43ac8b08a7b2cbb899b0"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/06_亡灵节主题地图实际玩法.png"
+      },
+      {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "2026跑酷奖励_宝箱待开启",
+        "kind": "开箱 | 奖励",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏结算奖励，Nice Run 与 Tap To Open 宝箱；来自2026录屏的常规机制，不是亡灵节限定，也不能据视频标题认定为每日任务奖励。；录屏发布 2026-02-09，时间点 08:45。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=cbmVtt26eTQ&t=525s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/05_本轮新增_签到任务抽奖领奖/07_2026跑酷奖励_宝箱待开启.png",
+        "size": [
+          576,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "1006a940c3645b1df92cd51782fd7541427cc92b7b80aeadf7e7df36970d59ea",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/cbmVtt26eTQ_525.png",
+            "metadata": {
+              "video_id": "cbmVtt26eTQ",
+              "video_title": "Temple Run 2 Daily Challenge Rewards Are INSANE!",
+              "uploader": "MyGameWorld",
+              "upload_date": "2026-02-09",
+              "timestamp": "08:45",
+              "seconds": 525,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/07_2026跑酷奖励_宝箱待开启.png",
+        "is_new": true
+      },
+      {
+        "game": "12_Temple_Run2_Dance_of_the_Dead_2026",
+        "game_name": "Temple Run 2 · Dance of the Dead 2026",
+        "title": "2026奖励清单_Claim_All一键领取",
+        "kind": "领奖 | 奖励",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "完整竖屏 Rewards 清单，显示道具和 Claim All 一键领取按钮；与上一张为开箱前后的不同状态。；录屏发布 2026-02-09，时间点 08:49。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=cbmVtt26eTQ&t=529s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "12_Temple_Run2_Dance_of_the_Dead_2026/05_本轮新增_签到任务抽奖领奖/08_2026奖励清单_Claim_All一键领取.png",
+        "size": [
+          576,
+          1280
+        ],
+        "orientation": "竖屏",
+        "pixel_sha256": "a534272a2bb5a41d54dc0c17fb15ab5d26ae0281d5aaf9c0d0ac87ac9ed3bb33",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/cbmVtt26eTQ_529.png",
+            "metadata": {
+              "video_id": "cbmVtt26eTQ",
+              "video_title": "Temple Run 2 Daily Challenge Rewards Are INSANE!",
+              "uploader": "MyGameWorld",
+              "upload_date": "2026-02-09",
+              "timestamp": "08:49",
+              "seconds": 529,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "12_Temple_Run2_Dance_of_the_Dead_2026/04_原始录屏帧/08_2026奖励清单_Claim_All一键领取.png",
+        "is_new": true
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "免费与付费奖励双轨",
+        "kind": "奖励进度｜领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "Flashback Dia de los Muertos 奖励轨道，显示 Coletar 领取按钮。；视频时间点 00:20；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=20s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/02_运营活动界面/01_免费与付费奖励双轨.png",
+        "size": [
+          1920,
+          864
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "2c32ec8ce685f000bb616f2b8c61aa44b3de992f5a4d64d544c73c21f9e3b9bd",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/01_免费与付费奖励双轨.png",
+            "metadata": {
+              "case": "8 Ball Pool · 亡灵节返场赛季 2026",
+              "folder": "04_8BallPool_Flashback_Dia_de_Muertos_2026",
+              "file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/01_免费与付费奖励双轨.png",
+              "original": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/原始视频帧/01_免费与付费奖励双轨.png",
+              "title": "免费与付费奖励双轨",
+              "kind": "奖励进度｜领奖",
+              "note": "Flashback Dia de los Muertos 奖励轨道，显示 Coletar 领取按钮。",
+              "orientation": "横屏补充",
+              "size": [
+                1920,
+                864
+              ],
+              "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=20s",
+              "video_id": "07a1OYTDTxE",
+              "timestamp": "00:20",
+              "seconds": 20.0,
+              "crop_xyxy": null,
+              "sha256_original": "2931b226ccf587df6a0f0304938c4db406d74284934dfdd6da2e4025ec7d5557"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/01_免费与付费奖励双轨.png"
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "吉他骷髅表情领取成功",
+        "kind": "领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "Parabéns / Você ganhou，Emote Flashback Vihuela。；视频时间点 00:40；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=40s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/02_运营活动界面/02_吉他骷髅表情领取成功.png",
+        "size": [
+          1920,
+          864
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "a889275c0a3383a685b164f37a1839c8c45a4762d711e7d43888a8c0a3a52878",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/02_吉他骷髅表情领取成功.png",
+            "metadata": {
+              "case": "8 Ball Pool · 亡灵节返场赛季 2026",
+              "folder": "04_8BallPool_Flashback_Dia_de_Muertos_2026",
+              "file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/02_吉他骷髅表情领取成功.png",
+              "original": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/原始视频帧/02_吉他骷髅表情领取成功.png",
+              "title": "吉他骷髅表情领取成功",
+              "kind": "领奖",
+              "note": "Parabéns / Você ganhou，Emote Flashback Vihuela。",
+              "orientation": "横屏补充",
+              "size": [
+                1920,
+                864
+              ],
+              "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=40s",
+              "video_id": "07a1OYTDTxE",
+              "timestamp": "00:40",
+              "seconds": 40.0,
+              "crop_xyxy": null,
+              "sha256_original": "06d835389a182cccd25a5ef65f1be0510c83c7cdb9c285e9370af309fbe0bece"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/02_吉他骷髅表情领取成功.png"
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "Mariachi骷髅头像领取成功",
+        "kind": "领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "实际奖励弹窗，含使用与继续按钮。；视频时间点 01:30；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=90s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/02_运营活动界面/03_Mariachi骷髅头像领取成功.png",
+        "size": [
+          1920,
+          864
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "9d9206c5057670436baf791c7a98a819cd36ef9863e23db0b85f35f3c301e6ae",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/03_Mariachi骷髅头像领取成功.png",
+            "metadata": {
+              "case": "8 Ball Pool · 亡灵节返场赛季 2026",
+              "folder": "04_8BallPool_Flashback_Dia_de_Muertos_2026",
+              "file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/03_Mariachi骷髅头像领取成功.png",
+              "original": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/原始视频帧/03_Mariachi骷髅头像领取成功.png",
+              "title": "Mariachi骷髅头像领取成功",
+              "kind": "领奖",
+              "note": "实际奖励弹窗，含使用与继续按钮。",
+              "orientation": "横屏补充",
+              "size": [
+                1920,
+                864
+              ],
+              "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=90s",
+              "video_id": "07a1OYTDTxE",
+              "timestamp": "01:30",
+              "seconds": 90.0,
+              "crop_xyxy": null,
+              "sha256_original": "e56dc342e29c191879135746ca0dc0439a4a3465b5fd9ef5412dba03a24774a0"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/03_Mariachi骷髅头像领取成功.png"
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "小号骷髅表情领取成功",
+        "kind": "领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "Emote Flashback Trompeta 结果页；与头像共用奖励弹窗模板。；视频时间点 03:30；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=210s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/02_运营活动界面/04_小号骷髅表情领取成功.png",
+        "size": [
+          1920,
+          864
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "ef07a131b90ba9d6c75a9320df0a2b6f5ffab93df1f82055ed0ed4f33285b53b",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/04_小号骷髅表情领取成功.png",
+            "metadata": {
+              "case": "8 Ball Pool · 亡灵节返场赛季 2026",
+              "folder": "04_8BallPool_Flashback_Dia_de_Muertos_2026",
+              "file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/04_小号骷髅表情领取成功.png",
+              "original": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/原始视频帧/04_小号骷髅表情领取成功.png",
+              "title": "小号骷髅表情领取成功",
+              "kind": "领奖",
+              "note": "Emote Flashback Trompeta 结果页；与头像共用奖励弹窗模板。",
+              "orientation": "横屏补充",
+              "size": [
+                1920,
+                864
+              ],
+              "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=210s",
+              "video_id": "07a1OYTDTxE",
+              "timestamp": "03:30",
+              "seconds": 210.0,
+              "crop_xyxy": null,
+              "sha256_original": "448b09a283625a72a753358fb630b44989546ce84c915310b15a2d7d059dc552"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/04_小号骷髅表情领取成功.png"
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "高等级奖励轨道",
+        "kind": "奖励进度",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "18—24级等更后段奖励，与第一张是同一页面不同滚动位置。；视频时间点 04:10；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=250s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/02_运营活动界面/05_高等级奖励轨道.png",
+        "size": [
+          1920,
+          864
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "c205b2dbebfbb1ae292d359a0625249de05706c1a284387aea96e29efdf590ff",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/05_高等级奖励轨道.png",
+            "metadata": {
+              "case": "8 Ball Pool · 亡灵节返场赛季 2026",
+              "folder": "04_8BallPool_Flashback_Dia_de_Muertos_2026",
+              "file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/05_高等级奖励轨道.png",
+              "original": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/原始视频帧/05_高等级奖励轨道.png",
+              "title": "高等级奖励轨道",
+              "kind": "奖励进度",
+              "note": "18—24级等更后段奖励，与第一张是同一页面不同滚动位置。",
+              "orientation": "横屏补充",
+              "size": [
+                1920,
+                864
+              ],
+              "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=250s",
+              "video_id": "07a1OYTDTxE",
+              "timestamp": "04:10",
+              "seconds": 250.0,
+              "crop_xyxy": null,
+              "sha256_original": "e3ee8592490e30c07ffadfb9ba0ce58df4e13a0437ff83eaf372b69c8bea7041"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/05_高等级奖励轨道.png"
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "随机宝箱开启与球杆碎片",
+        "kind": "开箱｜奖励",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "实际开箱界面，右侧展示获得的球杆碎片。；视频时间点 05:00；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=300s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/02_运营活动界面/06_随机宝箱开启与球杆碎片.png",
+        "size": [
+          1920,
+          864
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "bb39209daad85a11e28051e41f410acce330d1434260cbe73bad3f008c71309d",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/06_随机宝箱开启与球杆碎片.png",
+            "metadata": {
+              "case": "8 Ball Pool · 亡灵节返场赛季 2026",
+              "folder": "04_8BallPool_Flashback_Dia_de_Muertos_2026",
+              "file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/06_随机宝箱开启与球杆碎片.png",
+              "original": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/原始视频帧/06_随机宝箱开启与球杆碎片.png",
+              "title": "随机宝箱开启与球杆碎片",
+              "kind": "开箱｜奖励",
+              "note": "实际开箱界面，右侧展示获得的球杆碎片。",
+              "orientation": "横屏补充",
+              "size": [
+                1920,
+                864
+              ],
+              "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=300s",
+              "video_id": "07a1OYTDTxE",
+              "timestamp": "05:00",
+              "seconds": 300.0,
+              "crop_xyxy": null,
+              "sha256_original": "bf2afc701c8acc3f4389983b7f9d14d9c3786afaa3eb0787b4b1fe1257eb29a1"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/06_随机宝箱开启与球杆碎片.png"
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "金色宝箱奖励汇总",
+        "kind": "开箱｜领奖",
+        "nature": "公开录屏截帧／App内活动",
+        "note": "开启后展示金币和多种球杆碎片的结果。；视频时间点 05:50；未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=350s",
+        "group": "02_运营活动界面",
+        "origin_set": "Mexico_Recorded_Events_Batch2_2025-2026",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/02_运营活动界面/07_金色宝箱奖励汇总.png",
+        "size": [
+          1920,
+          864
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "aa9b1a190d75a8234b3327fc769c9c20f88e94efcba93338f12cad030bdd61a5",
+        "provenance": [
+          {
+            "input_folder": "Mexico_Recorded_Events_Batch2_2025-2026",
+            "input_file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/07_金色宝箱奖励汇总.png",
+            "metadata": {
+              "case": "8 Ball Pool · 亡灵节返场赛季 2026",
+              "folder": "04_8BallPool_Flashback_Dia_de_Muertos_2026",
+              "file": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/手机UI/07_金色宝箱奖励汇总.png",
+              "original": "App内活动参考_未确认H5/04_8BallPool_Flashback_Dia_de_Muertos_2026/原始视频帧/07_金色宝箱奖励汇总.png",
+              "title": "金色宝箱奖励汇总",
+              "kind": "开箱｜领奖",
+              "note": "开启后展示金币和多种球杆碎片的结果。",
+              "orientation": "横屏补充",
+              "size": [
+                1920,
+                864
+              ],
+              "source_url": "https://www.youtube.com/watch?v=07a1OYTDTxE&t=350s",
+              "video_id": "07a1OYTDTxE",
+              "timestamp": "05:50",
+              "seconds": 350.0,
+              "crop_xyxy": null,
+              "sha256_original": "0c8ef0929140ee39828b9576ba3a1a13d56419a60c9cfc3a2b2607ba6c84ee4d"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/07_金色宝箱奖励汇总.png"
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "Golden_Spin_幸运黄金转盘",
+        "kind": "抽奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "2025发布的手机端横屏录屏，保留系统悬浮辅助按钮。常规黄金转盘，非亡灵节限定活动。；录屏发布 2025-08-14，时间点 00:01。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=643hEa751oU&t=1s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/05_本轮新增_签到任务抽奖领奖/08_Golden_Spin_幸运黄金转盘.png",
+        "size": [
+          1280,
+          720
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "07a921628614fb1417984423ce04ff58c5aca964f664dda0d7424a60410f1f88",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/643hEa751oU_1.png",
+            "metadata": {
+              "video_id": "643hEa751oU",
+              "video_title": "Receiving 1000000 coins from lucky golden spin!",
+              "uploader": "Mr 8 Ball Pool",
+              "upload_date": "2025-08-14",
+              "timestamp": "00:01",
+              "seconds": 1,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/08_Golden_Spin_幸运黄金转盘.png",
+        "is_new": true
+      },
+      {
+        "game": "13_8BallPool_Flashback_Dia_de_Muertos_2026",
+        "game_name": "8 Ball Pool · 亡灵节返场赛季 2026",
+        "title": "Golden_Spin_百万金币领奖确认",
+        "kind": "抽奖 | 领奖",
+        "nature": "本轮新增／公开录屏手机UI",
+        "note": "开奖后显示500000基础奖励×2 VIP加成=1000000金币及 Collect 按钮，底部有下次免费抽取倒计时。；录屏发布 2025-08-14，时间点 00:20。发布日期不等同于活动上线日期；App内界面，未确认H5。",
+        "source_url": "https://www.youtube.com/watch?v=643hEa751oU&t=20s",
+        "group": "05_本轮新增_签到任务抽奖领奖",
+        "origin_set": "Video_Event_Sources",
+        "file": "13_8BallPool_Flashback_Dia_de_Muertos_2026/05_本轮新增_签到任务抽奖领奖/09_Golden_Spin_百万金币领奖确认.png",
+        "size": [
+          1280,
+          720
+        ],
+        "orientation": "横屏或宽幅",
+        "pixel_sha256": "5dc041aff3e7d5dc1738fa4d9dd2dbacd0ecb7c841eb707c389673154d9a7653",
+        "provenance": [
+          {
+            "input_folder": "Video_Event_Sources",
+            "input_file": "retained7_ui_crops/643hEa751oU_20.png",
+            "metadata": {
+              "video_id": "643hEa751oU",
+              "video_title": "Receiving 1000000 coins from lucky golden spin!",
+              "uploader": "Mr 8 Ball Pool",
+              "upload_date": "2025-08-14",
+              "timestamp": "00:20",
+              "seconds": 20,
+              "crop": null,
+              "theme": "常规或其他主题补充，非墨西哥主题认证",
+              "editing": "仅逐帧提取及裁掉画面外边栏；未补绘或改变UI内容"
+            }
+          }
+        ],
+        "original": "13_8BallPool_Flashback_Dia_de_Muertos_2026/04_原始录屏帧/09_Golden_Spin_百万金币领奖确认.png",
+        "is_new": true
+      }
+    ]
+  }
+}

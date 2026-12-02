@@ -1,0 +1,4 @@
+interface:
+  display_name: "墨西哥风格游戏界面skill"
+  short_description: "将原页面的主视觉、各类控件与美术资产同步改为墨西哥风格，保留交互层级与业务信息"
+  default_prompt: "使用 $mexican-game-art，沿用原图构图和我认可的组件质感，将主视觉、界面组件和美术资产整体改成墨西哥风格，保留原页功能、信息与状态。"
